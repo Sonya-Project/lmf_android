@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_centerInParent="true"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@color/transparent"
+    android:padding="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+
+        <LinearLayout
+            android:id="@+id/dlg_payment_success_ll_parent_cntnr"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shp_bg_rect_rounded_greeb_border_white_medium"
+            android:orientation="vertical"
+            android:paddingStart="26dp"
+            android:paddingTop="15dp"
+            android:paddingEnd="26dp"
+            android:paddingBottom="35dp">
+
+            <LinearLayout
+                android:id="@+id/dlg_moneywallet_ll_details_cntnr"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/dlg_quiz_result_txv_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:textAlignment="center"
+                    android:layout_gravity="center_horizontal"
+                    android:text="Are you sure you want to delete this account? If you have subscription, it will be lost."
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/fontsize_small" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="horizontal">
+
+                    <!--                    <TextView-->
+                    <!--                        android:id="@+id/dlg_quiz_result_txv_grade"-->
+                    <!--                        android:layout_width="wrap_content"-->
+                    <!--                        android:layout_height="wrap_content"-->
+                    <!--                        android:layout_marginTop="10dp"-->
+                    <!--                        android:text="&#45;&#45;"-->
+                    <!--                        android:textColor="@color/thm_green"-->
+                    <!--                        android:textSize="@dimen/fontsize_mini" />-->
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="30dp"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/dlg_delete_account_btn_continue"
+                        android:layout_width="0dp"
+                        android:layout_height="35dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginEnd="45dp"
+                        android:layout_weight="0.5"
+                        android:background="@drawable/shp_rect_rounded_blue_medium"
+                        android:text="Continue"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/fontsize_small" />
+
+                    <Button
+                        android:id="@+id/dlg_delete_account_btn_cancel"
+                        android:layout_width="0dp"
+                        android:layout_height="35dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_weight="0.5"
+                        android:background="@drawable/shp_rounded_bg_red"
+                        android:text="Cancel"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/fontsize_small" />
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/thm_bg">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="20dp"
+        android:paddingHorizontal="15dp">
+
+
+        <TextView
+            android:id="@+id/listitem_connect_txv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mentoring Programme"
+            android:layout_gravity="center_horizontal"
+            android:paddingEnd="5dp"
+            android:layout_marginTop="15dp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_normal"
+            android:includeFontPadding="false"
+            android:layout_marginStart="5dp"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Where do you currently work/study (please mention
+role + company/school)? *"
+            android:layout_gravity="start"
+            android:paddingEnd="5dp"
+            android:layout_marginTop="15dp"
+            android:textStyle="bold"
+            android:ellipsize="end"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_mini"
+            android:includeFontPadding="false"
+            android:layout_marginStart="5dp"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/edttext_height_large"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/shp_rect_rounded_white_medium">
+
+            <EditText
+                android:id="@+id/frg_mentoring_four_edt_type_one"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/edttext_height_large"
+                android:layout_marginStart="2dp"
+                android:background="@color/transparent"
+                android:gravity="start|center_vertical"
+                android:hint="Type here (Write N/A it not applicable)"
+                android:imeOptions="actionNext"
+                android:inputType="text"
+                android:paddingStart="15dp"
+                android:lines="1"
+                android:singleLine="true"
+                android:textAlignment="viewStart"
+                android:textColor="@color/black"
+                android:textColorHint="@color/gray"
+                android:textSize="@dimen/fontsize_mini" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="How did you find out about this programme?"
+            android:layout_gravity="start"
+            android:paddingEnd="5dp"
+            android:layout_marginTop="15dp"
+            android:textStyle="bold"
+            android:ellipsize="end"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_mini"
+            android:includeFontPadding="false"
+            android:layout_marginStart="5dp"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/edttext_height_large"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/shp_rect_rounded_white_medium">
+
+            <EditText
+                android:id="@+id/frg_mentoring_four_edt_two"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/edttext_height_large"
+                android:layout_marginStart="2dp"
+                android:background="@color/transparent"
+                android:gravity="start|center_vertical"
+                android:hint="Type here (Help our marketing and comms)"
+                android:imeOptions="actionDone"
+                android:inputType="text"
+                android:paddingStart="15dp"
+                android:lines="1"
+                android:singleLine="true"
+                android:textAlignment="viewStart"
+                android:textColor="@color/black"
+                android:textColorHint="@color/gray"
+                android:textSize="@dimen/fontsize_mini" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/frg_mentoring_four_btn_continue"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/edttext_height_large"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/shp_rounded_bg_red"
+            android:ellipsize="end"
+            android:includeFontPadding="false"
+            android:lines="1"
+            android:paddingBottom="@dimen/button_font_padding"
+            android:text="Submit"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="@dimen/fontsize_mini"
+            android:textStyle="bold" />
+    </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

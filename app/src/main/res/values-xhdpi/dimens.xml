@@ -1,0 +1,49 @@
+<resources>
+
+    <!--MainActivity-->
+    <dimen name="toolbar_height">42dp</dimen>
+    <dimen name="btmtabbar_height">59dp</dimen>
+    <dimen name="btmtabbar_inner_height">55dp</dimen>
+    <dimen name="btmtabbar_icon_size">20dp</dimen>
+
+    <dimen name="prb_drawable_tick_default_spacing">5dp</dimen>
+
+
+    <!--FONTS -->
+
+    <dimen name="fontsize_medium">18sp</dimen>
+    <dimen name="fontsize_normal">16sp</dimen>
+    <dimen name="fontsize_small">14sp</dimen>
+    <dimen name="fontsize_mini">12sp</dimen>
+    <dimen name="fontsize_tiny">10sp</dimen>
+    <dimen name="fontsize_tiny2">10sp</dimen>
+    <dimen name="fontsize_minute">8sp</dimen>
+    <dimen name="fontsize_micro">6sp</dimen>
+    <dimen name="fontsize_badge">10sp</dimen><!--SPECAIL CASE (using fontsize_tiny) -->
+
+
+    <dimen name="textview_font_padding_top">0dp</dimen><!--3dp-->
+
+    <dimen name="divider_height">0.5dp</dimen>
+
+
+    <!--iSinwan Fields-->
+
+    <dimen name="button_font_padding">0dp</dimen>
+    <dimen name="edttext_font_padding">0dp</dimen>
+    <dimen name="textview_font_padding">0dp</dimen>
+    <dimen name="textview_font_padding_bottombar">0dp</dimen>
+
+    <!-- side drawer sizes size -->
+
+
+    <dimen name="edttext_height_medium">36dp</dimen>
+    <dimen name="edttext_height_large">50dp</dimen>
+    <dimen name="edttext_bottom_padding">5dp</dimen>
+    <dimen name="edttext_gaptop">10dp</dimen>
+
+    <dimen name="button_height_medium">36dp</dimen>
+    <dimen name="button_radius_medium">18dp</dimen>
+
+
+</resources>

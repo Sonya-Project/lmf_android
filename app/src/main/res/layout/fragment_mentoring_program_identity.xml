@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/thm_bg">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="15dp"
+            android:paddingTop="20dp">
+
+
+            <TextView
+                android:id="@+id/listitem_connect_txv_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="15dp"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:paddingEnd="5dp"
+                android:text="Mentoring Programme"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_normal"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="25dp"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:paddingEnd="5dp"
+                android:text="How do you identify? *"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_mini"
+                android:textStyle="bold" />
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/shp_rect_rounded_white_medium">
+
+                <Spinner
+                    android:id="@+id/frg_mentorship_spr_identify"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_centerVertical="true"
+
+                    android:dropDownWidth="match_parent"
+                    android:overlapAnchor="false"
+                    android:paddingStart="10dp"
+                    android:popupBackground="@color/thm_bg"
+                    android:spinnerMode="dropdown" />
+            </RelativeLayout>
+
+            <RadioGroup
+                android:id="@+id/frg_mentoring_identity_rdb_grp_gender"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:visibility="gone">
+
+                <RadioButton
+                    android:id="@+id/female"
+                    style="@style/radionbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:paddingLeft="10dip"
+                    android:text="Female"
+                    android:textSize="@dimen/fontsize_mini" />
+
+                <RadioButton
+                    android:id="@+id/male"
+                    style="@style/radionbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:checked="false"
+                    android:paddingLeft="10dip"
+                    android:text="Male"
+                    android:textSize="@dimen/fontsize_mini" />
+
+                <RadioButton
+                    android:id="@+id/non"
+                    style="@style/radionbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:checked="false"
+                    android:paddingLeft="10dip"
+                    android:text="Non Binary"
+                    android:textSize="@dimen/fontsize_mini" />
+
+                <RadioButton
+                    android:id="@+id/gender"
+                    style="@style/radionbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:checked="false"
+                    android:paddingLeft="10dip"
+                    android:text="Gender Fluid"
+                    android:textSize="@dimen/fontsize_mini" />
+
+
+                <RadioButton
+                    android:id="@+id/other"
+                    style="@style/radionbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:checked="false"
+                    android:paddingLeft="10dip"
+                    android:text="Other"
+                    android:textSize="@dimen/fontsize_mini" />
+            </RadioGroup>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/edttext_height_large"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/shp_rect_rounded_white_medium"
+                android:visibility="gone">
+
+                <EditText
+                    android:id="@+id/frg_mentoring_identity_edt_other"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/edttext_height_large"
+                    android:layout_marginStart="2dp"
+                    android:background="@color/transparent"
+                    android:gravity="start|center_vertical"
+                    android:hint="Other (Type it here)"
+                    android:imeOptions="actionNext"
+                    android:inputType="text"
+                    android:lines="1"
+                    android:paddingStart="15dp"
+                    android:singleLine="true"
+                    android:textAlignment="viewStart"
+                    android:textColor="@color/black"
+                    android:textColorHint="@color/gray"
+                    android:textSize="@dimen/fontsize_mini" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="20dp"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:paddingEnd="5dp"
+                android:text="What do you currently do? *"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_mini"
+                android:textStyle="bold" />
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/shp_rect_rounded_white_medium">
+
+                <Spinner
+                    android:id="@+id/frg_mentorship_spr_currently_do"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_centerVertical="true"
+
+                    android:dropDownWidth="match_parent"
+                    android:overlapAnchor="false"
+                    android:paddingStart="10dp"
+                    android:popupBackground="@color/thm_bg"
+                    android:spinnerMode="dropdown" />
+            </RelativeLayout>
+
+            <RadioGroup
+                android:id="@+id/frg_mentoring_identity_rdb_grp_currently_do"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:visibility="gone">
+
+                <RadioButton
+                    android:id="@+id/work"
+                    style="@style/radionbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:paddingLeft="10dip"
+                    android:text="Work"
+                    android:textSize="@dimen/fontsize_mini" />
+
+                <RadioButton
+                    android:id="@+id/study"
+                    style="@style/radionbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:checked="false"
+                    android:paddingLeft="10dip"
+                    android:text="Study"
+                    android:textSize="@dimen/fontsize_mini" />
+
+                <RadioButton
+                    android:id="@+id/looking"
+                    style="@style/radionbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:checked="false"
+                    android:paddingLeft="10dip"
+                    android:text="Looking for a Job"
+                    android:textSize="@dimen/fontsize_mini" />
+
+                <RadioButton
+                    android:id="@+id/inbetween"
+                    style="@style/radionbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:checked="false"
+                    android:paddingLeft="10dip"
+                    android:text="In between Jobs"
+                    android:textSize="@dimen/fontsize_mini" />
+
+
+                <RadioButton
+                    android:id="@+id/run"
+                    style="@style/radionbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:checked="false"
+                    android:paddingLeft="10dip"
+                    android:text="Run my own business"
+                    android:textSize="@dimen/fontsize_mini" />
+
+                <RadioButton
+                    android:id="@+id/unemployed"
+                    style="@style/radionbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:checked="false"
+                    android:paddingLeft="10dip"
+                    android:text="Unemployed"
+                    android:textSize="@dimen/fontsize_mini" />
+
+                <RadioButton
+                    android:id="@+id/otherss"
+                    style="@style/radionbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:checked="false"
+                    android:paddingLeft="10dip"
+                    android:text="Other"
+                    android:textSize="@dimen/fontsize_mini" />
+            </RadioGroup>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="20dp"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:paddingEnd="5dp"
+                android:text="Where do you live? *"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_mini"
+                android:textStyle="bold" />
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/shp_rounded_white_blue_border"
+                android:gravity="center_vertical">
+
+                <Spinner
+                    android:id="@+id/frg_personalinfo_spr_country"
+                    android:layout_width="match_parent"
+                    android:layout_height="35dp"
+                    android:dropDownWidth="match_parent"
+                    android:overlapAnchor="false"
+                    android:popupBackground="@color/thm_bg"
+                    android:spinnerMode="dropdown" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/edttext_height_large"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/shp_rect_rounded_white_medium">
+
+                <EditText
+                    android:id="@+id/frg_mentoring_identity_edt_url"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/edttext_height_large"
+                    android:layout_marginStart="2dp"
+                    android:background="@color/transparent"
+                    android:gravity="start|center_vertical"
+                    android:hint="Please share your Linkedin URL"
+                    android:imeOptions="actionDone"
+                    android:inputType="text"
+                    android:lines="1"
+                    android:paddingStart="15dp"
+                    android:singleLine="true"
+                    android:textAlignment="viewStart"
+                    android:textColor="@color/black"
+                    android:textColorHint="@color/gray"
+                    android:textSize="@dimen/fontsize_mini" />
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_marginTop="40dp"
+                android:orientation="horizontal"
+
+                android:paddingHorizontal="0dp">
+
+                <Button
+                    android:id="@+id/frg_mentoring_identity_btn_previos"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/edttext_height_large"
+                    android:layout_weight="0.5"
+                    android:background="@drawable/shp_rounded_bg_red_dim"
+                    android:ellipsize="end"
+                    android:includeFontPadding="false"
+                    android:lines="1"
+                    android:paddingBottom="@dimen/button_font_padding"
+                    android:text="Previous"
+                    android:textAllCaps="false"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/fontsize_mini"
+                    android:textStyle="bold" />
+
+                <View
+                    android:layout_width="60dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/frg_mentoring_identity_btn_next"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/edttext_height_large"
+                    android:layout_weight="0.5"
+                    android:background="@drawable/shp_rounded_bg_red"
+                    android:ellipsize="end"
+                    android:includeFontPadding="false"
+                    android:lines="1"
+                    android:paddingBottom="@dimen/button_font_padding"
+                    android:text="Next"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/fontsize_mini"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

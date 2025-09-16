@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/thm_bg">
+
+
+
+    <RelativeLayout
+        android:id="@+id/rl_header"
+        android:layout_width="match_parent"
+        android:layout_height="50dp">
+
+        <com.appbroker.roundedimageview.RoundedImageView
+            android:id="@+id/header_imv_user"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="10dp"
+            android:scaleType="fitXY"
+            android:background="@drawable/shp_bg_rounded_gray_tiny" />
+
+        <TextView
+            android:id="@+id/header_txv_header_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginStart="5dp"
+            android:ellipsize="end"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:paddingEnd="5dp"
+            android:text="Build Your Network"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_normal"
+            android:textStyle="bold" />
+
+        <RelativeLayout
+            android:id="@+id/header_rl_right_button"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="10dp">
+
+            <com.urway.careership_android.Utils.RoundedCornerImageView
+                android:id="@+id/frg_connect_imv_switch"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_centerInParent="true"
+                android:src="@drawable/ic_list_view" />
+        </RelativeLayout>
+    </RelativeLayout>
+
+    <com.urway.careership_android.Utils.ExpandableHeightGridView
+        android:id="@+id/frg_live_rcv_connections"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginTop="10dp"
+        android:layout_marginHorizontal="10dp"
+        android:background="@color/transparent"
+        android:numColumns="2"
+        android:layout_below="@+id/rl_header"
+        android:divider="@null"
+        />
+
+
+<!--card view-->
+    <RelativeLayout
+        android:id="@+id/frg_live_rl_connect_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="visible"
+        android:layout_below="@+id/rl_header">
+
+
+    <TextView
+        android:id="@+id/frg_live_feeds_txv_no_data"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Oops! Looks like there aren't any people nearby you"
+        android:textColor="@color/black"
+        android:visibility="gone"
+        android:textSize="@dimen/fontsize_small"
+        android:layout_centerInParent="true"
+        android:textAlignment="center"
+        android:textStyle="bold"
+        android:paddingHorizontal="30dp"
+        />
+
+        <TextView
+            android:id="@+id/header_txv_no_data"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginStart="5dp"
+            android:visibility="gone"
+            android:ellipsize="end"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:paddingEnd="5dp"
+            android:text="No data found"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_mini" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.yuyakaido.android.cardstackview.CardStackView
+            android:id="@+id/cardStackView"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="0.88"
+            android:layout_marginTop="10dp"
+            android:layout_below="@+id/rl_header"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="0.12"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/frg_live_feeds_btn_maybe_later"
+                android:layout_width="0dp"
+                android:layout_height="45dp"
+                android:layout_weight="0.5"
+                android:background="@drawable/shp_rounded_white_blue_border"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:lines="1"
+                android:paddingBottom="@dimen/button_font_padding"
+                android:text="Maybe Later"
+                android:textAllCaps="false"
+                android:textColor="@color/blue"
+                android:layout_marginEnd="20dp"
+                android:layout_marginStart="15dp"
+                android:textSize="@dimen/fontsize_small"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/frg_live_feeds_btn_connect"
+                android:layout_width="0dp"
+                android:layout_height="45dp"
+                android:layout_weight="0.5"
+                android:background="@drawable/shp_rounded_bg_red"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:lines="1"
+                android:layout_marginEnd="15dp"
+                android:paddingBottom="@dimen/button_font_padding"
+                android:text="Connect"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="@dimen/fontsize_small"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    </RelativeLayout>
+
+</RelativeLayout>

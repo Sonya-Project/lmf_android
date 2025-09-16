@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/transparent">
+
+    <LinearLayout
+        android:id="@+id/listitem_connect_ll_parent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        android:paddingBottom="10dp"
+        android:background="@drawable/shp_rounded_white_blue_border_mini"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <com.urway.careership_android.Utils.CircleImageView
+            android:id="@+id/listitem_connect_imv_image"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:background="@drawable/shp_circle_gray_gradient"
+            android:layout_marginTop="15dp"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:id="@+id/listitem_connect_txv_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="--"
+                android:paddingHorizontal="5dp"
+                android:layout_marginTop="15dp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_mini"
+                android:includeFontPadding="false"
+                />
+
+            <TextView
+                android:id="@+id/listitem_connect_txv_role"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="--"
+                android:layout_marginTop="7dp"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_tiny"
+                android:layout_marginBottom="15dp"
+                android:includeFontPadding="false"/>
+
+            <LinearLayout
+                android:id="@+id/listitem_connect_ll_chat"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:paddingHorizontal="10dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/shp_bg_rounded_blue_border_mini"
+                android:gravity="center">
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:visibility="visible"
+                    android:src="@drawable/ic_request_mentor"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:text="Request Mentorship"
+                    android:textSize="@dimen/fontsize_tiny"
+                    android:textColor="@color/blue"
+                    android:textStyle="bold"
+                    android:includeFontPadding="false"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/listitem_connect_txv_req_sent"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:visibility="gone"
+                android:paddingHorizontal="20dp"
+                android:layout_marginBottom="10dp"
+                android:gravity="center_vertical"
+                android:background="@drawable/shp_bg_rounded_blue_border_mini"
+                android:text="Request Sent"
+                android:textSize="@dimen/fontsize_mini"
+                android:textColor="@color/blue"
+                android:textStyle="bold"
+                android:includeFontPadding="false"/>
+
+
+
+
+
+        </LinearLayout>
+
+
+
+
+    </LinearLayout>
+
+</RelativeLayout>

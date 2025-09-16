@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/frg_phone_number_ll_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/thm_bg"
+    android:orientation="vertical">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="25dp">
+
+            <TextView
+                android:id="@+id/frg_subscription_txv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Choose your \nSubscription Plan"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_medium"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:visibility="gone"
+                android:text="Choose your interests."
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_mini" />
+
+            <LinearLayout
+                android:id="@+id/frg_subscription_ll_parent_cntnr"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/frg_subscription_plan_ll_access_code"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/shp_rounded_white_yellow_border"
+
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp">
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="100dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/frg_subscription_plan_txv_use_access_code"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:textColor="@color/black"
+                            android:text="Use Access Code"
+                            android:textStyle="bold"
+                            android:textSize="@dimen/fontsize_mini"
+                            android:includeFontPadding="false"
+                            />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/frg_subscription_plan_ll_edit_access_code"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/edttext_height_large"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginEnd="40dp"
+                    android:layout_marginBottom="15dp"
+                    android:visibility="gone"
+                    android:background="@drawable/shp_rect_rounded_white_medium">
+
+                    <EditText
+                        android:id="@+id/frg_subscription_plan_edt_access_code"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edttext_height_large"
+                        android:layout_marginStart="2dp"
+
+                        android:background="@color/transparent"
+                        android:gravity="start|center_vertical"
+                        android:hint="Enter Access Code"
+                        android:imeOptions="actionDone"
+                        android:inputType="text"
+                        android:paddingStart="15dp"
+                        android:lines="1"
+                        android:singleLine="true"
+                        android:textAlignment="viewStart"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/gray"
+                        android:textSize="@dimen/fontsize_mini" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/frg_subscription_plan_ll_monthly"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/shp_rounded_white_yellow_border"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="10dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp">
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="100dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/frg_subscription_plan_txv_monthly"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:textColor="@color/black"
+                            android:text="Monthly Plan"
+                            android:textStyle="bold"
+                            android:textSize="@dimen/fontsize_mini"
+                            android:includeFontPadding="false"
+                            />
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginStart="-80dp"
+                        android:gravity="end|center_vertical"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/frg_subscription_plan_txv_monthly_amount"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/black"
+                            android:text="$--"
+                            android:textAlignment="textStart"
+                            android:textStyle="bold"
+                            android:textSize="@dimen/fontsize_mini"
+                            android:includeFontPadding="false"
+                            />
+
+
+                    </LinearLayout>
+
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/frg_subscription_plan_ll_yearly"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/shp_rounded_white_yellow_border"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="10dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp">
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="100dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/frg_subscription_plan_txv_yearly"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:textColor="@color/black"
+                            android:text="Yearly Plan"
+                            android:textStyle="bold"
+                            android:textSize="@dimen/fontsize_mini"
+                            android:includeFontPadding="false"
+                            />
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginStart="-80dp"
+                        android:gravity="end|center_vertical"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/frg_subscription_plan_txv_yearly_amount"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/black"
+                            android:text="$--"
+                            android:textAlignment="textStart"
+                            android:textStyle="bold"
+                            android:textSize="@dimen/fontsize_mini"
+                            android:includeFontPadding="false"
+                            />
+
+
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/frg_subscription_plan_ll_free_trial"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/shp_rounded_white_yellow_border"
+                    android:visibility="visible"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp">
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="100dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/frg_subscription_plan_txv_free_trial"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:textColor="@color/black"
+                            android:text="Try for Free"
+                            android:textStyle="bold"
+                            android:textSize="@dimen/fontsize_mini"
+                            android:includeFontPadding="false"
+                            />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:textColor="@color/black"
+                            android:text="Use 7 days free trial"
+                            android:textSize="@dimen/fontsize_tiny"
+                            android:includeFontPadding="false"
+                            />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginStart="-80dp"
+                        android:gravity="end|center_vertical"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/black"
+                            android:text="$0.00"
+                            android:textAlignment="textStart"
+                            android:textStyle="bold"
+                            android:textSize="@dimen/fontsize_mini"
+                            android:includeFontPadding="false"
+                            />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/black"
+                            android:text="One tTime"
+                            android:textAlignment="textStart"
+                            android:textSize="@dimen/fontsize_tiny"
+                            android:includeFontPadding="false"
+                            />
+
+
+                    </LinearLayout>
+                </LinearLayout>
+
+
+                <Button
+                    android:id="@+id/frg_subscription_btn_subscribe"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/edttext_height_large"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:background="@drawable/shp_rounded_bg_red"
+                    android:ellipsize="end"
+                    android:includeFontPadding="false"
+                    android:lines="1"
+                    android:paddingBottom="@dimen/button_font_padding"
+                    android:text="Purchase"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/fontsize_mini"
+                    android:textStyle="bold" />
+
+
+            </LinearLayout>
+        </LinearLayout>
+
+
+
+
+
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:sothree="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/thm_bg">
+
+
+
+        <com.sothree.slidinguppanel.SlidingUpPanelLayout
+            android:id="@+id/sliding_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="bottom"
+            sothree:umanoPanelHeight="0dp"
+            sothree:umanoShadowHeight="4dp">
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent">
+
+
+                <RelativeLayout
+                    android:id="@+id/rl_header"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="5dp">
+
+                    <RelativeLayout
+                        android:id="@+id/header_rl_back"
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:layout_centerVertical="true">
+
+                        <ImageView
+                            android:id="@+id/header_imv_back"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:layout_centerVertical="true"
+                            android:layout_marginLeft="10dp"
+                            android:src="@drawable/ic_back_new" />
+
+                    </RelativeLayout>
+
+
+                    <TextView
+                        android:id="@+id/header_txv_header_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginStart="5dp"
+                        android:ellipsize="end"
+                        android:includeFontPadding="false"
+                        android:maxLines="1"
+                        android:paddingEnd="5dp"
+                        android:text=""
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/fontsize_normal"
+                        android:textStyle="bold" />
+
+                    <RelativeLayout
+                        android:id="@+id/header_rl_right_button"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="10dp">
+
+                        <ImageView
+                            android:id="@+id/frg_connect_imv_switch"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:layout_centerInParent="true"
+                            android:src="@drawable/ic_edit_new" />
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/header_rl_right_menu"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="10dp"
+                        android:visibility="gone">
+
+                        <ImageView
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:layout_centerInParent="true"
+                            android:src="@drawable/ic_menu" />
+                    </RelativeLayout>
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:layout_below="@id/rl_header"
+                    android:layout_centerHorizontal="true"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="10dp"
+                    android:elevation="2dp">
+
+                    <com.urway.careership_android.Utils.CircleImageView
+                        android:id="@+id/frg_user_profile_imv_user"
+                        android:layout_width="100dp"
+                        android:layout_height="100dp"
+                        android:background="@drawable/shp_circle_gray_gradient" />
+
+                    <RelativeLayout
+                        android:id="@+id/frg_user_profile_rl_capture"
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentBottom="true"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:id="@+id/frg_user_profile_imv_capture"
+                            android:layout_width="35dp"
+                            android:layout_height="35dp"
+                            android:layout_centerInParent="true"
+                            android:src="@drawable/ic_capture" />
+                    </RelativeLayout>
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/rl_header"
+                    android:layout_marginHorizontal="15dp"
+                    android:layout_marginTop="60dp"
+                    android:background="@drawable/shp_bg_rounded_transparent_blue_border"
+                    android:gravity="center_horizontal">
+
+                    <TextView
+                        android:id="@+id/frg_user_profile_txv_mentor"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerHorizontal="true"
+                        android:visibility="gone"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_alignParentEnd="true"
+                        android:text="Mentor"
+                        android:includeFontPadding="false"
+                        android:background="@drawable/shp_bg_rounded_light_gray"
+                        android:gravity="center_horizontal"
+                        android:textAlignment="center"
+                        android:textColor="@color/red"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="5dp"
+                        android:textStyle="bold"
+                        android:textSize="@dimen/fontsize_tiny" />
+
+                    <TextView
+                        android:id="@+id/frg_user_profile_txv_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginTop="60dp"
+                        android:text="User Name"
+                        android:gravity="center_horizontal"
+                        android:textAlignment="center"
+                        android:textColor="@color/black"
+                        android:textSize="20dp"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/frg_user_profile_txv_name"
+                        android:layout_marginHorizontal="0.5dp"
+                        android:layout_marginTop="20dp"
+                        android:background="@drawable/shp_bg_rounded_light_blue_bottom_cornors"
+                        android:orientation="vertical"
+                        android:padding="10dp">
+
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:includeFontPadding="false"
+                            android:text="About"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/fontsize_small"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/frg_user_profile_txv_about"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:includeFontPadding="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/fontsize_mini" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:includeFontPadding="false"
+                            android:text="Your Interests"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/fontsize_small"
+                            android:textStyle="bold" />
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/frg_user_profile_rcv_tags"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:background="@color/transparent" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="15dp"
+                            android:includeFontPadding="false"
+                            android:text="What do you currently do?"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/fontsize_small"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/frg_user_profile_txv_currently_do"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:includeFontPadding="false"
+                            android:text="--"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/fontsize_mini" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:includeFontPadding="false"
+                            android:text="Where do you currently live?"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/fontsize_small"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/frg_user_profile_txv_currently_live"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:includeFontPadding="false"
+                            android:text="--"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/fontsize_mini" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:includeFontPadding="false"
+                            android:text="Your Socials"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/fontsize_small"
+                            android:textStyle="bold" />
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="10dp"
+                            android:background="@drawable/shp_rounded_white_blue_border"
+                            android:gravity="center_vertical"
+                            android:paddingHorizontal="15dp">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:src="@drawable/ic_insta_new" />
+
+                            <TextView
+                                android:id="@+id/frg_user_profile_txv_insta"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:ellipsize="end"
+                                android:includeFontPadding="false"
+                                android:lines="1"
+                                android:text=""
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/fontsize_mini" />
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="10dp"
+                            android:background="@drawable/shp_rounded_white_blue_border"
+                            android:gravity="center_vertical"
+                            android:paddingHorizontal="15dp">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:src="@drawable/ic_linkedin_new" />
+
+                            <TextView
+                                android:id="@+id/frg_user_profile_txv_linkedin"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:ellipsize="end"
+                                android:includeFontPadding="false"
+                                android:lines="1"
+                                android:text=""
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/fontsize_mini" />
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="10dp"
+                            android:background="@drawable/shp_rounded_white_blue_border"
+                            android:gravity="center_vertical"
+                            android:paddingHorizontal="15dp">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:src="@drawable/ic_twitter_new" />
+
+                            <TextView
+                                android:id="@+id/frg_user_profile_txv_twitter"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:ellipsize="end"
+                                android:includeFontPadding="false"
+                                android:lines="1"
+                                android:text=""
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/fontsize_mini" />
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="10dp"
+                            android:background="@drawable/shp_rounded_white_blue_border"
+                            android:gravity="center_vertical"
+
+                            android:paddingHorizontal="15dp">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:src="@drawable/ic_tiktok_new" />
+
+                            <TextView
+                                android:id="@+id/frg_user_profile_txv_tiktok"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:ellipsize="end"
+                                android:includeFontPadding="false"
+                                android:lines="1"
+                                android:text=""
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/fontsize_mini" />
+
+                        </LinearLayout>
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/frg_user_profile_rcv_questions"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginBottom="30dp"
+                            android:background="@color/transparent" />
+
+
+                    </LinearLayout>
+
+
+                </RelativeLayout>
+            </RelativeLayout>
+            </ScrollView>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+            <include layout="@layout/lay_report_user"/>
+
+            </RelativeLayout>
+        </com.sothree.slidinguppanel.SlidingUpPanelLayout>
+
+
+
+</RelativeLayout>

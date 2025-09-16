@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clickable="true"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <View
+            android:id="@+id/lst_itm_chat_vew_gapStart"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_alignParentStart="true"
+            android:background="@color/transparent"
+            android:visibility="visible" />
+
+
+        <View
+            android:id="@+id/lst_itm_chat_vew_gapEnd"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_alignParentEnd="true"
+            android:background="@color/transparent"
+            android:visibility="visible" />
+
+        <RelativeLayout
+            android:id="@+id/lst_itm_chat_rl_chat_bbl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:layout_toStartOf="@+id/lst_itm_chat_vew_gapEnd"
+            android:layout_toEndOf="@+id/lst_itm_chat_vew_gapStart"
+            android:paddingStart="10dp"
+            android:paddingTop="10dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="10dp">
+
+            <!--<mafatdriver.andpercent.com.mafatdriver.Utils.RoundedImageView-->
+            <!--android:id="@+id/lst_itm_chat_rmv_dp"-->
+            <!--android:layout_width="25dp"-->
+            <!--android:visibility="gone"-->
+            <!--android:layout_height="25dp"-->
+            <!--android:layout_marginBottom="10dp"-->
+            <!--android:src="@drawable/icn_dp" />-->
+
+            <TextView
+                android:id="@+id/lst_itm_chat_txv_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:gravity="start"
+                android:includeFontPadding="false"
+                android:text="Willan- Rider"
+                android:textColor="@color/gray"
+                android:textSize="@dimen/fontsize_small"
+                android:visibility="gone" />
+
+
+            <TextView
+                android:id="@+id/lst_itm_chat_txv_msg"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/lst_itm_chat_txv_name"
+                android:includeFontPadding="false"
+                android:text="Lomod tempor"
+                android:textColor="@color/gray"
+                android:textSize="@dimen/fontsize_small"
+                android:visibility="visible" />
+
+            <LinearLayout
+                android:id="@+id/lst_itm_chat_ll_multimedia"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:gravity="end"
+                android:layout_below="@+id/lst_itm_chat_txv_msg">
+
+
+                <ImageView
+                    android:id="@+id/lst_itm_chat_imv_thumbnail"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:layout_marginTop="8dp"
+                    android:visibility="visible"
+                    android:layout_gravity="start"
+                    android:scaleType="centerCrop" />
+
+                <ImageView
+                    android:id="@+id/lst_itm_chat_imv_my_image"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_gravity="end"
+                    android:scaleType="centerCrop" />
+
+            </LinearLayout>
+
+
+            <TextView
+                android:id="@+id/lst_itm_chat_txv_day_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/lst_itm_chat_ll_multimedia"
+                android:layout_alignParentStart="true"
+                
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="10dp"
+                android:includeFontPadding="false"
+                android:text="Tue | 6:00 PM"
+                android:textColor="@color/white"
+                android:textSize="@dimen/fontsize_tiny"
+                android:visibility="gone" />
+
+        </RelativeLayout>
+
+
+
+
+        <RelativeLayout
+            android:id="@+id/lst_itm_chat_rl_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:visibility="gone"
+            android:layout_centerVertical="true">
+
+            <com.urway.careership_android.Utils.CircleImageView
+                android:id="@+id/lst_itm_chat_imv_user"
+                android:layout_width="35dp"
+                android:layout_height="35dp" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/lst_itm_chat_rl_image_rider"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true">
+
+            <com.urway.careership_android.Utils.CircleImageView
+                android:id="@+id/lst_itm_chat_imv_rider"
+                android:layout_width="35dp"
+                android:layout_height="35dp" />
+
+        </RelativeLayout>
+
+
+    </RelativeLayout>
+</LinearLayout>

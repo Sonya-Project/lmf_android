@@ -1,0 +1,12 @@
+<resources>
+
+    <dimen name="fontsize_medium">22sp</dimen>
+    <dimen name="fontsize_normal">20sp</dimen>
+    <dimen name="fontsize_small">18sp</dimen>
+    <dimen name="fontsize_mini">16sp</dimen>
+    <dimen name="fontsize_tiny">14sp</dimen>
+    <dimen name="fontsize_tiny2">10sp</dimen>
+    <dimen name="fontsize_micro">10sp</dimen>
+    <dimen name="fontsize_badge">12sp</dimen><!--SPECAIL CASE (using fontsize_tiny) -->
+
+</resources>

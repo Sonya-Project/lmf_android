@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/frg_phone_number_ll_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/thm_bg"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <RelativeLayout
+            android:id="@+id/frg_signup_number_rl_back_cntnr"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="10dp">
+
+            <ImageView
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:layout_centerInParent="true"
+                android:src="@drawable/ic_bac" />
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/frg_signup_number_rl_back_cntnr"
+            android:orientation="vertical"
+            android:padding="25dp">
+
+            <TextView
+                android:id="@+id/frg_phone_number_txv_frg_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Create new Password"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_medium"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Your new password must be unique from those
+previously used."
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_mini" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="80dp"
+                android:orientation="horizontal">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edttext_height_large"
+                        android:background="@drawable/shp_rect_rounded_white_medium">
+
+                        <EditText
+                            android:id="@+id/frg_signin_edt_password"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/edttext_height_large"
+                            android:layout_marginStart="2dp"
+                            android:background="@color/transparent"
+                            android:gravity="start|center_vertical"
+                            android:hint="New Password"
+                            android:imeOptions="actionNext"
+                            android:inputType="textPassword"
+                            android:lines="1"
+                            android:paddingStart="15dp"
+                            android:singleLine="true"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/gray"
+                            android:textSize="@dimen/fontsize_mini" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edttext_height_large"
+                        android:layout_marginTop="15dp"
+                        android:background="@drawable/shp_rect_rounded_white_medium">
+
+                        <EditText
+                            android:id="@+id/frg_signin_edt_cnf_password"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/edttext_height_large"
+                            android:layout_marginStart="2dp"
+                            android:background="@color/transparent"
+                            android:gravity="start|center_vertical"
+                            android:hint="Confirm Password"
+                            android:imeOptions="actionNext"
+                            android:inputType="textPassword"
+                            android:lines="1"
+                            android:paddingStart="15dp"
+                            android:singleLine="true"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/gray"
+                            android:textSize="@dimen/fontsize_mini" />
+                    </LinearLayout>
+
+
+                    <Button
+                        android:id="@+id/frg_change_password_btn_next"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edttext_height_large"
+                        android:layout_above="@+id/frg_signin_txv_signup"
+                        android:layout_marginTop="30dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="@drawable/shp_rounded_bg_red"
+                        android:ellipsize="end"
+                        android:includeFontPadding="false"
+                        android:lines="1"
+                        android:paddingBottom="@dimen/button_font_padding"
+                        android:text="Reset Password"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/fontsize_mini"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:layout_gravity="center_horizontal"
+                android:gravity="center_vertical"
+                android:text="Remember Password?"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_mini" />
+
+            <TextView
+                android:id="@+id/frg_change_passwrd_txv_resend"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:layout_gravity="center_horizontal"
+                android:gravity="center_vertical"
+                android:text=" Login"
+                android:textColor="@color/thm_red"
+                android:textSize="@dimen/fontsize_mini" />
+        </LinearLayout>
+
+
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,133 @@
+<resources>
+
+    <!--region Application-->
+    <string name="app_name">LMF Network</string>
+    <string name="goole_maps_key">AIzaSyDykNkzGorhQSSUDKkJUzSYFMK04_YeHQ4</string>
+    <!--    <string name="paystack_test_public_key">pk_test_9beef8f72ade7507b6a205012cc68e2019d51fe2</string>-->
+    <!--    <string name="google_api_key">AIzaSyCeC9g9JnLz17np8LcpKpp2EltDMiOkjxw</string>-->
+
+    <!--endregion-->
+
+
+    <string-array name="loan_type">
+        <item>Personal Loan</item>
+        <item>Colletral Loan</item>
+    </string-array>
+    <string-array name="yes_no">
+        <item>Yes</item>
+        <item>No</item>
+    </string-array>
+
+    <!--region  Screen Titles-->
+    <string name="ttl_prdmenu">Menu</string>
+    <string name="ttl_orders">Orders</string>
+    <string name="ttl_offers">Offers</string>
+    <string name="ttl_more">More</string>
+    <string name="ttl_cart">Cart</string>
+    <string name="ttl_profile">Profile</string>
+    <string name="ttl_contact_us">Contact Us</string>
+    <string name="ttl_notifications">Notifications</string>
+    <string name="ttl_about_us">About Us</string>
+    <string name="frg_more_about_us">ABOUT US</string>
+    <string name="ttl_terms">Terms \u0026 Conditions</string>
+    <string name="ttl_privacyplcy">Privacy Policy</string>
+    <!--endregion-->
+
+    <!--Custom Alert Dialogue Camera Strings-->
+    <string name="custm_alert_camera_add_photo">Add Photo!</string>
+    <string name="custm_alert_camera_take_photo">Take Photo</string>
+    <string name="custm_alert_camera_select_gallery">Select from Gallery</string>
+    <string name="custm_alert_camera_cancel">Cancel</string>
+
+    <!--region Messages-->
+    <string name="invalid_phone">Please enter a valid Mobile Number</string>
+    <string name="invalid_email">Please enter a valid Email Address</string>
+    <string name="invalid_name">Please enter your Name</string>
+    <string name="invalid_password">Please enter the Password</string>
+    <string name="invalid_new_password">Please enter the New Password</string>
+    <string name="invalid_cnf_password">Please fill in the Confirm Password</string>
+    <string name="invalid_password_short">Password cannot be less than 6 characters</string>
+    <string name="invalid_newpassword_short">New Password cannot be less than 6 characters</string>
+    <string name="invalid_password_mismatch">Password and Confirm Password do not match</string>
+    <string name="invalid_newpassword_mismatch">New Password and Confirm Password do not match</string>
+    <string name="empty_code">Please enter your Verification Code</string>
+    <string name="invalid_code">Please enter a valid Code</string>
+    <string name="no_value_changed">Please edit any field before it can be saved</string>
+    <string name="msg_noitems">No items found</string>
+    <!--endregion-->
+
+    <string name="msg_permission_denied">Permission denied</string>
+
+    <!--region  Dialog Messages-->
+    <string name="dlg_caution">Caution</string>
+    <string name="dlg_ok">OK</string>
+    <string name="dlg_cancel">CANCEL</string>
+    <string name="dlg_loc_sett_ttl">Please activate your phone\'s location services</string>
+    <string name="dlg_loc_sett_msg">Tap OK to go to Settings</string>
+    <!--endregion-->
+
+    <!--region IntroActivity-->
+    <string name="frg_welcome_agree_text">By continuing, you agree to <b>CAPTall\'s Terms and Conditions</b> and <b>Privacy Policy</b> and allow CAPTall to send sms and email to communicate with you</string>
+    <string name="act_intro_switchlang">ع</string>
+    <string name="act_intro_bt_eng">English</string>
+    <string name="act_intro_bt_arbc">العربية</string>
+    <string name="act_intro_signin_heading">SIGN IN</string>
+    <string name="act_intro_signup_heading">SIGN UP</string>
+    <string name="act_intro_forgotpass_heading">FORGOT PASSWORD</string>
+    <string name="act_intro_verification_heading">VERIFICATION CODE</string>
+    <string name="act_intro_name">Enter Name</string>
+    <string name="act_intro_email">Enter Email ID (Optional)</string>
+    <string name="act_intro_phonenum">Enter Mobile Number</string>
+    <string name="act_intro_password">Enter Password</string>
+    <string name="act_intro_cnfpassword">Confirm Password</string>
+    <string name="act_intro_verfcode">Enter Verification Code</string>
+    <string name="act_intro_signin">SIGN IN</string>
+    <string name="act_intro_confirm">CONFIRM</string>
+    <string name="act_intro_register">REGISTER</string>
+    <string name="act_intro_sendemail">SEND</string>
+    <string name="act_intro_forgotpassword">Forgot Password?</string>
+    <string name="act_intro_ddntreceive">Didn\'t receive the code? </string>
+    <string name="act_intro_dnthave">Not a member? </string>
+    <string name="act_intro_already">Already a member? </string>
+    <string name="act_intro_register_here">Register Here!</string>
+    <string name="act_intro_signin_here">Sign in Here!</string>
+    <string name="act_intro_send_again">Send Again</string>
+    <string name="act_intro_change_passw_change_password">CHANGE PASSWORD</string>
+    <string name="act_intro_change_passw_enter_passw">Enter Password</string>
+    <string name="act_intro_change_passw_confirm_password">Confirm Password</string>
+    <string name="act_intro_change_passw_confirm">CONFIRM</string>
+    <!--endregion-->
+
+    <!--region BottomTab-->
+    <string name="tab_prdmenu">MENU</string>
+    <string name="tab_orders">ORDERS</string>
+    <string name="tab_offers">OFFERS</string>
+    <string name="tab_more">MORE</string>
+    <!--endregion-->
+
+
+    <!--region MainActivity-->
+    <string name="act_main_cancel">Cancel</string>
+    <!--endregion-->
+
+    <!--region MoreFragment-->
+    <string name="more_language">(العربية)</string>
+    <string name="more_swtchlang">SWITCH LANGUAGE</string>
+    <string name="more_profile">PROFILE</string>
+    <string name="more_notifications">NOTIFICATIONS</string>
+    <string name="more_terms">TERMS \u0026 CONDITIONS</string>
+    <string name="more_privacyplcy">PRIVACY POLICY</string>
+    <string name="more_logout">LOG OUT</string>
+    <!--endregion-->
+
+    <!--region ProfileFragment-->
+    <string name="profile_name">Your Name</string>
+    <string name="profile_email">Email ID</string>
+    <string name="profile_phonenum">Mobile Number</string>
+    <string name="profile_password">Password</string>
+    <string name="profile_newpassword">New Password</string>
+    <string name="profile_cnfpassword">Confirm Password</string>
+    <string name="profile_update">UPDATE</string>
+    <!--endregion-->
+
+</resources>

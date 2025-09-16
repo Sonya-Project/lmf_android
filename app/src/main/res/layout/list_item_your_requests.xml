@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/transparent">
+
+    <RelativeLayout
+        android:id="@+id/list_item_your_requests_ll_parent_cntnr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingVertical="10dp">
+
+        <com.urway.careership_android.Utils.CircleImageView
+            android:id="@+id/lay_connect_mentor_imv_user"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/shp_circle_gray_gradient" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:layout_marginEnd="110dp"
+            android:layout_toEndOf="@+id/lay_connect_mentor_imv_user"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/lay_connect_mentor_txv_user_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:lines="1"
+                android:text="--"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_mini"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/lay_connect_mentor_txv_user_desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="--"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_mini" />
+
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/list_item_your_requests_btn_status"
+            android:layout_width="wrap_content"
+            android:layout_height="23dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/shp_rounded_blue_mini"
+            android:paddingHorizontal="13dp"
+            android:text="View Request"
+            android:textColor="@color/white"
+            android:textSize="@dimen/fontsize_tiny"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/list_item_your_requests_btn_other_status"
+            android:layout_width="wrap_content"
+            android:layout_height="23dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:visibility="gone"
+            android:background="@drawable/shp_rounded_blue_mini"
+            android:paddingHorizontal="13dp"
+            android:text=""
+            android:textColor="@color/white"
+            android:textSize="@dimen/fontsize_tiny"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:layout_below="@+id/list_item_your_requests_ll_parent_cntnr"
+        android:layout_marginTop="5dp"
+        android:background="@color/thm_divider" />
+</RelativeLayout>

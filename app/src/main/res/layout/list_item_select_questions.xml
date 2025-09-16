@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:id="@+id/list_item_select_questions_ll_parent_cntnr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingVertical="12dp">
+
+        <androidx.appcompat.widget.AppCompatCheckBox
+            android:id="@+id/list_item_slct_question_chb_question"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:layout_marginStart="5dp"/>
+
+
+            <TextView
+                android:id="@+id/list_item_select_questions_txv_question"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:text="--"
+                android:layout_marginStart="10dp"
+                android:paddingHorizontal="13dp"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_mini" />
+
+    </LinearLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_below="@+id/list_item_select_questions_ll_parent_cntnr"
+        android:background="@color/white"/>
+
+</RelativeLayout>

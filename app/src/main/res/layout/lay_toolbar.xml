@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/toolbar_height"
+    android:background="@color/white"
+    android:visibility="visible"
+    android:paddingEnd="10dp">
+
+
+    <LinearLayout
+        android:id="@+id/laytlbr_ll_back"
+        android:layout_width="45dp"
+        android:layout_height="match_parent"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:gravity="center">
+
+        <ImageView
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:background="@drawable/ic_back" />
+    </LinearLayout>
+
+
+
+    <TextView
+        android:id="@+id/laytlbr_txv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:includeFontPadding="false"
+        android:paddingBottom="@dimen/textview_font_padding"
+        android:paddingTop="@dimen/textview_font_padding"
+        android:text="AppTitle"
+        android:textColor="@color/black"
+        android:textSize="@dimen/fontsize_mini"
+        android:textStyle="bold" />
+
+
+    <TextView
+        android:id="@+id/laytlbr_txv_status"
+        android:layout_width="wrap_content"
+        android:layout_height="22dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:includeFontPadding="false"
+        android:paddingStart="10dp"
+        android:visibility="gone"
+        android:paddingEnd="10dp"
+        android:gravity="center_vertical"
+        android:background="@drawable/shp_rect_rounded_orange_medium"
+        android:paddingBottom="@dimen/textview_font_padding"
+        android:paddingTop="@dimen/textview_font_padding"
+        android:text="Pending"
+        android:textColor="@color/white"
+        android:textSize="@dimen/fontsize_tiny" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:layout_alignParentBottom="true"
+        android:background="@color/thm_divider"/>
+
+    <LinearLayout
+        android:id="@+id/laytlbr_ll_convert"
+        android:layout_width="45dp"
+        android:layout_height="match_parent"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:visibility="gone"
+        android:gravity="center">
+
+        <ImageView
+            android:layout_width="23dp"
+            android:layout_height="23dp"
+            android:background="@drawable/ic_convert" />
+    </LinearLayout>
+
+
+</RelativeLayout>

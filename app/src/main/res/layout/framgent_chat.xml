@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clickable="true"
+    android:orientation="vertical">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/thm_bg">
+
+        <RelativeLayout
+            android:id="@+id/rl_header"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <ImageView
+                android:id="@+id/header_imv_back"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="10dp"
+                android:background="@drawable/ic_back_new" />
+
+            <TextView
+                android:id="@+id/header_txv_header_user_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="55dp"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:paddingEnd="5dp"
+                android:text=""
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_normal"
+                android:textStyle="bold" />
+
+            <com.appbroker.roundedimageview.RoundedImageView
+                android:id="@+id/header_imv_user"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="10dp"
+                android:layout_alignParentEnd="true"
+                android:background="@drawable/shp_bg_rounded_gray_tiny" />
+
+        </RelativeLayout>
+
+
+
+        <!--Shop / Sender-->
+        <GridView
+            android:id="@+id/frg_chat_grd_view"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_above="@+id/frg_chat_rl_snd_msg"
+            android:layout_below="@+id/rl_header"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:gravity="center"
+            android:numColumns="1"
+            android:stretchMode="columnWidth"
+            android:verticalSpacing="15dp"
+            android:visibility="visible" />
+
+        <TextView
+            android:id="@+id/frg_chat_txv_no_data"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:visibility="gone"
+            android:text="No chat available"
+            android:textColor="@color/gray"
+            android:textSize="@dimen/fontsize_mini"/>
+
+        <RelativeLayout
+            android:id="@+id/frg_chat_rl_snd_msg"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_alignParentBottom="true"
+            android:paddingStart="9dp"
+            android:gravity="center_vertical"
+            android:paddingTop="5dp"
+            android:paddingEnd="9dp"
+            android:paddingBottom="5dp">
+
+
+            <com.urway.careership_android.Utils.CircleImageView
+                android:id="@+id/frg_chat_imv_attachment"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_user_placholder"/>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginEnd="5dp"
+                android:background="@drawable/shp_rect_rounded_white_medium"
+                android:layout_toEndOf="@+id/frg_chat_imv_attachment">
+
+                <EditText
+                    android:id="@+id/frg_chat_edt_msg"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="79dp"
+                    android:background="@color/transparent"
+                    android:gravity="center_vertical|start"
+                    android:hint="Write your message..."
+                    android:includeFontPadding="false"
+                    android:minHeight="20dp"
+                    android:padding="10dp"
+                    android:paddingStart="10dp"
+                    android:paddingBottom="@dimen/edttext_font_padding"
+                    android:textColor="@color/black"
+                    android:textColorHint="@color/gray"
+                    android:textCursorDrawable="@null"
+                    android:textSize="@dimen/fontsize_mini" />
+
+                <Button
+                    android:id="@+id/frg_chat_btn_attach"
+                    android:layout_width="29dp"
+                    android:layout_height="29dp"
+                    android:layout_centerVertical="true"
+                    android:layout_toStartOf="@+id/frg_chat_btn_send"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/ic_camera"
+                    android:ellipsize="end"
+                    android:includeFontPadding="false"
+                    android:lines="1"
+                    android:paddingBottom="@dimen/button_font_padding"
+                    android:textAllCaps="false"
+                    android:textColor="@color/textColorPrimaryLight"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/frg_chat_btn_send"
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/ic_send"
+                    android:ellipsize="end"
+                    android:includeFontPadding="false"
+                    android:lines="1"
+                    android:paddingBottom="@dimen/button_font_padding"
+                    android:textAllCaps="false"
+                    android:textColor="@color/textColorPrimaryLight"
+                    android:textStyle="bold" />
+
+            </RelativeLayout>
+
+
+        </RelativeLayout>
+    </RelativeLayout>
+
+
+</RelativeLayout>

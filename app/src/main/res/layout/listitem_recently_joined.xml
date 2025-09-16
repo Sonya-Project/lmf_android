@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="70dp"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/transparent">
+
+    <LinearLayout
+        android:id="@+id/listitem_recently_joined_rl_parent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingBottom="10dp"
+        android:gravity="center_horizontal"
+        android:layout_marginEnd="10dp"
+        android:orientation="vertical">
+
+
+            <com.urway.careership_android.Utils.CircleImageView
+                android:id="@+id/listitem_recently_joined_imv_user"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                app:civ_border_color="@color/white"
+                app:civ_border_width="0.5dp"/>
+        <TextView
+            android:id="@+id/listitem_recently_joined_txv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Name"
+            android:textAlignment="center"
+            android:maxLines="2"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="5dp"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_mini"
+            android:includeFontPadding="false"
+            android:layout_gravity="center_horizontal"/>
+    </LinearLayout>
+
+</RelativeLayout>

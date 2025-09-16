@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/frg_phone_number_ll_main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/thm_bg"
+    android:clickable="true"
+    android:orientation="vertical">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="10dp"
+            android:padding="15dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select a question to add to your profile"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="@dimen/fontsize_small" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:orientation="vertical"
+                android:background="@drawable/shp_bg_rounded_blue_light">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/lay_panel_dynamic_questions_rcv_questions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/transparent"/>
+
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/lay_panel_dynamic_questions_btn_done"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="25dp"
+                android:background="@drawable/shp_rounded_bg_red"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:lines="1"
+                android:paddingBottom="@dimen/button_font_padding"
+                android:text="Done"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="@dimen/fontsize_mini"
+                android:textStyle="bold" />
+
+
+            <Button
+                android:id="@+id/lay_panel_dynamic_questions_btn_cancel"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/shp_rounded_white_blue_border"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:lines="1"
+                android:paddingBottom="@dimen/button_font_padding"
+                android:text="Cancel"
+                android:textAllCaps="false"
+                android:textColor="@color/blue"
+                android:textSize="@dimen/fontsize_mini"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+</RelativeLayout>

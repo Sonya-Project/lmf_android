@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/transparent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/listitem_module_txv_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Name"
+            android:paddingEnd="5dp"
+            android:layout_marginTop="10dp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_mini"
+            android:includeFontPadding="false"
+            android:layout_marginStart="5dp"
+            />
+
+        <LinearLayout
+            android:id="@+id/listitem_module"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/shp_rounded_white_mini"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/listitem_module_txv_index"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="0.1"
+                android:text="01"
+                android:gravity="center"
+                android:paddingEnd="5dp"
+                android:layout_marginTop="10dp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:textColor="@color/gray"
+                android:textSize="@dimen/fontsize_tiny"
+                android:includeFontPadding="false"
+                android:layout_marginStart="5dp"
+                />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_weight="0.75"
+                android:layout_gravity="center_vertical"
+
+                android:layout_marginStart="10dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/listitem_module_txv_video_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Name"
+                    android:paddingEnd="5dp"
+                    android:textStyle="bold"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/fontsize_mini"
+                    android:includeFontPadding="false"
+                    android:layout_marginStart="5dp"
+                    />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="12dp"
+                        android:layout_height="14dp"
+                        android:layout_marginStart="10dp"
+                        android:src="@drawable/ic_tv"/>
+
+                    <TextView
+                        android:id="@+id/listitem_module_txv_video_count"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="--"
+                        android:maxLines="2"
+                        android:ellipsize="end"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/fontsize_minute"
+                        android:includeFontPadding="false"
+                        android:layout_marginStart="5dp"/>
+
+                    <ImageView
+                        android:layout_width="12dp"
+                        android:layout_height="14dp"
+                        android:layout_marginStart="20dp"
+                        android:src="@drawable/ic_quiz_small"/>
+
+                    <TextView
+                        android:id="@+id/listitem_module_txv_quiz_count"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="--"
+                        android:maxLines="2"
+                        android:ellipsize="end"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/fontsize_minute"
+                        android:includeFontPadding="false"
+                        android:layout_marginStart="5dp"/>
+
+
+                </LinearLayout>
+
+
+
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/listitem_module_ll_play"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:layout_weight="0.15">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:padding="10dp"
+                    android:background="@drawable/shp_circle_red"
+                    android:src="@drawable/ic_play_white"/>
+
+            </LinearLayout>
+
+
+
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+
+</RelativeLayout>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/transparent">
+
+    <ImageView
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="20dp"
+        android:elevation="2dp"
+        android:tint="@color/gray"
+        android:src="@drawable/ic_testimonial_one"
+        android:layout_centerVertical="true"/>
+
+    <ImageView
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginEnd="20dp"
+        android:elevation="2dp"
+        android:layout_alignParentEnd="true"
+        android:tint="@color/gray"
+        android:src="@drawable/ic_testimonial_two"
+        android:layout_centerVertical="true"/>
+
+    <LinearLayout
+        android:id="@+id/listitem_events_ll_parent"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:layout_marginTop="15dp"
+        android:paddingTop="15dp"
+        android:paddingBottom="5dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginBottom="50dp"
+        android:layout_marginEnd="5dp"
+        android:gravity="center_horizontal"
+        android:background="@drawable/shp_rounded_white_mini"
+        android:orientation="vertical">
+
+        <com.urway.careership_android.Utils.CircleImageView
+            android:id="@+id/listitem_testimonials_imv_user"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/shp_circle_gray_gradient"
+          />
+
+        <TextView
+            android:id="@+id/listitem_testimonials_txv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="--"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:layout_marginHorizontal="60dp"
+            android:ellipsize="end"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_mini"
+            android:includeFontPadding="false"
+            android:layout_marginStart="5dp"
+            />
+
+        <TextView
+            android:id="@+id/listitem_testimonials_txv_desc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="5dp"
+            android:ellipsize="end"
+            android:maxLines="4"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_tiny"
+            android:includeFontPadding="false"
+            android:layout_marginStart="50dp"
+            android:layout_marginEnd="50dp"
+            />
+
+    </LinearLayout>
+
+</RelativeLayout>

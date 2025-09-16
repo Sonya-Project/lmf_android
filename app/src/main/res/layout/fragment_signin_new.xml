@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/frg_phone_number_ll_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/thm_bg"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+
+
+    <RelativeLayout
+        android:id="@+id/frg_signup_number_rl_back_cntnr"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        >
+        <ImageView
+            android:id="@+id/iv_back"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:padding="5dp"
+            android:layout_centerInParent="true"
+            android:src="@drawable/ic_back_new" />
+    </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="25dp">
+
+            <TextView
+                android:id="@+id/frg_phone_number_txv_frg_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Welcome Back!"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_medium"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Log in to see more"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_mini" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="80dp"
+                android:orientation="horizontal">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edttext_height_large"
+                        android:background="@drawable/shp_rect_rounded_white_medium">
+
+                        <EditText
+                            android:id="@+id/frg_signin_edt_email"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/edttext_height_large"
+                            android:layout_marginStart="2dp"
+                            android:background="@color/transparent"
+                            android:gravity="start|center_vertical"
+                            android:hint="Enter your email"
+                            android:imeOptions="actionNext"
+                            android:inputType="text"
+                            android:lines="1"
+                            android:paddingStart="15dp"
+                            android:singleLine="true"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/gray"
+                            android:textSize="@dimen/fontsize_mini" />
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edttext_height_large"
+                        android:layout_marginTop="15dp"
+                        android:background="@drawable/shp_rect_rounded_white_medium">
+
+                        <EditText
+                            android:id="@+id/frg_signin_edt_password"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/edttext_height_large"
+                            android:layout_marginStart="2dp"
+                            android:background="@color/transparent"
+                            android:gravity="start|center_vertical"
+                            android:hint="Enter your password"
+                            android:imeOptions="actionDone"
+                            android:inputType="textPassword"
+                            android:maxLength="@integer/max_length_phone"
+                            android:paddingStart="15dp"
+                            android:singleLine="true"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/gray"
+                            android:textSize="@dimen/fontsize_mini" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/frg_signin_txv_forgetpassword"
+                        android:layout_width="wrap_content"
+                        android:layout_height="30dp"
+                        android:layout_gravity="end"
+                        android:gravity="center_vertical"
+                        android:text="Forget Password?"
+                        android:textColor="@color/thm_red"
+                        android:textSize="@dimen/fontsize_mini" />
+
+
+                    <Button
+                        android:id="@+id/frg_signin_btn_next"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edttext_height_large"
+                        android:layout_above="@+id/frg_signin_txv_signup"
+                        android:layout_marginTop="30dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="@drawable/shp_rounded_bg_red"
+                        android:ellipsize="end"
+                        android:includeFontPadding="false"
+                        android:lines="1"
+                        android:paddingBottom="@dimen/button_font_padding"
+                        android:text="Login"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/fontsize_mini"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="30dp"
+                        android:layout_marginTop="20dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:visibility="gone">
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="0.5dp"
+                            android:layout_weight="0.4"
+                            android:background="@color/black" />
+
+                        <TextView
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_weight="0.1"
+                            android:gravity="center"
+                            android:text="or Login with"
+                            android:textColor="@color/gray"
+                            android:textSize="@dimen/fontsize_mini" />
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="0.5dp"
+                            android:layout_weight="0.4"
+                            android:background="@color/black" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/frg_welcome_rl_signup_google"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edttext_height_large"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="20dp"
+                        android:background="@drawable/shp_rounded_bg_red_dim"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:visibility="gone">
+
+                        <ImageView
+                            android:layout_width="18dp"
+                            android:layout_height="18dp"
+                            android:layout_gravity="center_vertical"
+                            android:layout_marginEnd="20dp"
+                            android:src="@drawable/ic_google_new" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerHorizontal="true"
+                            android:layout_gravity="center_vertical"
+                            android:gravity="center"
+                            android:text="Continue with Google"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/fontsize_mini"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_gravity="center_horizontal"
+            android:gravity="center_vertical"
+            android:text="Don’t have an account? "
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_mini" />
+        <TextView
+            android:id="@+id/frg_signin_txv_signup"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_gravity="center_horizontal"
+            android:gravity="center_vertical"
+            android:text="Register Now"
+            android:textColor="@color/thm_red"
+            android:textSize="@dimen/fontsize_mini" />
+    </LinearLayout>
+
+    </RelativeLayout>
+</RelativeLayout>

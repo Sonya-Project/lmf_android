@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clickable="false"
+    android:background="@color/transparent">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:clickable="false"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:id="@+id/lisitem_courses_categories_rl_parent"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:background="@drawable/shp_rounded_white_mini">
+
+            <ImageView
+                android:id="@+id/lisitem_courses_categories_imv_image"
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:layout_centerInParent="true"
+                android:src="@drawable/ic_home" />
+
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/lisitem_courses_categories_txv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="UI/UX"
+            android:layout_marginTop="5dp"
+            android:gravity="center"
+            android:maxLines="2"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_tiny"
+            android:includeFontPadding="false"
+            android:layout_gravity="center_horizontal"/>
+    </LinearLayout>
+
+</RelativeLayout>

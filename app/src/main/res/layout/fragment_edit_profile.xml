@@ -1,0 +1,472 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/thm_bg">
+
+    <com.sothree.slidinguppanel.SlidingUpPanelLayout xmlns:sothree="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/sliding_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="bottom"
+        sothree:umanoPanelHeight="0dp"
+        sothree:umanoShadowHeight="4dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+
+            <RelativeLayout
+                android:id="@+id/rl_header"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="5dp">
+
+                <RelativeLayout
+                    android:id="@+id/header_rl_back"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:layout_centerVertical="true">
+
+                    <ImageView
+                        android:id="@+id/header_imv_back"
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="10dp"
+                        android:tint="@color/blue"
+                        android:src="@drawable/ic_cross_blue" />
+
+                </RelativeLayout>
+
+
+                <TextView
+                    android:id="@+id/header_txv_header_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="50dp"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:paddingEnd="5dp"
+                    android:text="Edit Profile"
+                    android:textColor="@color/blue"
+                    android:textSize="@dimen/fontsize_small"
+                    android:textStyle="bold" />
+
+                <RelativeLayout
+                    android:id="@+id/header_rl_right_button"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="10dp">
+
+                </RelativeLayout>
+            </RelativeLayout>
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/rl_header">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="15dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:includeFontPadding="false"
+                        android:text="Your Name"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/fontsize_small"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edttext_height_large"
+                        android:layout_marginTop="7dp"
+                        android:background="@drawable/shp_rounded_white_blue_border">
+
+                        <EditText
+                            android:id="@+id/frg_edit_profile_edt_name"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/edttext_height_large"
+                            android:layout_marginStart="2dp"
+                            android:background="@color/transparent"
+                            android:gravity="start|center_vertical"
+                            android:hint="Enter your name"
+                            android:imeOptions="actionNext"
+                            android:inputType="text"
+                            android:lines="1"
+                            android:paddingStart="15dp"
+                            android:singleLine="true"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/gray"
+                            android:textSize="@dimen/fontsize_mini" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:includeFontPadding="false"
+                        android:text="About You"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/fontsize_small"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="7dp"
+                        android:background="@drawable/shp_rounded_white_blue_border_medium">
+
+                        <EditText
+                            android:id="@+id/frg_edit_profile_edt_about"
+                            android:layout_width="match_parent"
+                            android:layout_height="100dp"
+                            android:layout_marginStart="2dp"
+                            android:background="@color/transparent"
+                            android:gravity="start"
+                            android:hint="About You"
+                            android:imeOptions="actionDone"
+                            android:inputType="textMultiLine"
+                            android:lines="7"
+                            android:maxLines="5"
+                            android:padding="10dp"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/gray"
+                            android:textSize="@dimen/fontsize_mini" />
+                    </LinearLayout>
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:includeFontPadding="false"
+                            android:text="Your Interests"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/fontsize_small"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:id="@+id/frg_edit_profile_ll_edit_interests"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:gravity="center_vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentStart="true"
+                                android:includeFontPadding="false"
+                                android:text="Edit"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/fontsize_mini"
+                                android:textStyle="bold" />
+
+                            <ImageView
+                                android:layout_width="15dp"
+                                android:layout_height="15dp"
+                                android:layout_marginStart="8dp"
+                                android:src="@drawable/ic_edit_new"
+                                sothree:tint="@color/blue" />
+                        </LinearLayout>
+                    </RelativeLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/frg_edit_profile_rcv_interests"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_marginTop="10dp"
+                        android:background="@color/transparent" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:includeFontPadding="false"
+                        android:text="What do you currently do?"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/fontsize_small"
+                        android:textStyle="bold" />
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="5dp"
+                        android:layout_height="45dp"
+                        android:gravity="center_vertical"
+                        android:background="@drawable/shp_rounded_white_blue_border">
+                        <Spinner
+                            android:id="@+id/frg_personalinfo_spr_currently_do"
+                            android:layout_width="match_parent"
+                            android:layout_height="35dp"
+                            android:popupBackground="@color/thm_bg"
+                            android:dropDownWidth="match_parent"
+                            android:overlapAnchor="false"
+                            android:spinnerMode="dropdown" />
+                    </RelativeLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:includeFontPadding="false"
+                        android:text="Where do your currently live?"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/fontsize_small"
+                        android:textStyle="bold" />
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="5dp"
+                        android:layout_height="45dp"
+                        android:gravity="center_vertical"
+                        android:background="@drawable/shp_rounded_white_blue_border">
+                        <Spinner
+                            android:id="@+id/frg_personalinfo_spr_country"
+                            android:layout_width="match_parent"
+                            android:layout_height="35dp"
+                            android:popupBackground="@color/thm_bg"
+                            android:dropDownWidth="match_parent"
+                            android:overlapAnchor="false"
+                            android:spinnerMode="dropdown" />
+                    </RelativeLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:includeFontPadding="false"
+                        android:text="Your Socials"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/fontsize_small"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edttext_height_large"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/shp_rounded_white_blue_border">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_gravity="center_vertical"
+                            android:layout_marginStart="13dp"
+                            android:tint="@color/blue"
+                            android:src="@drawable/ic_insta_new" />
+
+                        <EditText
+                            android:id="@+id/frg_edit_profile_edt_insta"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/edttext_height_large"
+                            android:layout_marginStart="2dp"
+                            android:background="@color/transparent"
+                            android:gravity="start|center_vertical"
+                            android:hint="Instagram"
+                            android:imeOptions="actionDone"
+                            android:inputType="text"
+                            android:lines="1"
+                            android:paddingStart="15dp"
+                            android:singleLine="true"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/gray"
+                            android:textSize="@dimen/fontsize_mini" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edttext_height_large"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/shp_rounded_white_blue_border">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_gravity="center_vertical"
+                            android:layout_marginStart="13dp"
+                            android:src="@drawable/ic_linkedin_new" />
+
+                        <EditText
+                            android:id="@+id/frg_edit_profile_edt_linkedin"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/edttext_height_large"
+                            android:layout_marginStart="2dp"
+                            android:background="@color/transparent"
+                            android:gravity="start|center_vertical"
+                            android:hint="Linkedin"
+                            android:imeOptions="actionDone"
+                            android:inputType="text"
+                            android:lines="1"
+                            android:paddingStart="15dp"
+                            android:singleLine="true"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/gray"
+                            android:textSize="@dimen/fontsize_mini" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edttext_height_large"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/shp_rounded_white_blue_border">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_gravity="center_vertical"
+                            android:layout_marginStart="13dp"
+                            android:src="@drawable/ic_tiktok_new" />
+
+                        <EditText
+                            android:id="@+id/frg_edit_profile_edt_tiktok"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/edttext_height_large"
+                            android:layout_marginStart="2dp"
+                            android:background="@color/transparent"
+                            android:gravity="start|center_vertical"
+                            android:hint="Tiktok"
+                            android:imeOptions="actionDone"
+                            android:inputType="text"
+                            android:lines="1"
+                            android:paddingStart="15dp"
+                            android:singleLine="true"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/gray"
+                            android:textSize="@dimen/fontsize_mini" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edttext_height_large"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/shp_rounded_white_blue_border">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_gravity="center_vertical"
+                            android:layout_marginStart="13dp"
+                            android:src="@drawable/ic_twitter_new" />
+
+                        <EditText
+                            android:id="@+id/frg_edit_profile_edt_twitter"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/edttext_height_large"
+                            android:layout_marginStart="2dp"
+                            android:background="@color/transparent"
+                            android:gravity="start|center_vertical"
+                            android:hint="Twitter"
+                            android:imeOptions="actionDone"
+                            android:inputType="text"
+                            android:lines="1"
+                            android:paddingStart="15dp"
+                            android:singleLine="true"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/gray"
+                            android:textSize="@dimen/fontsize_mini" />
+                    </LinearLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/frg_edit_profile_rcv_other_questions"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp" />
+
+                    <LinearLayout
+                        android:id="@+id/frg_edit_profile_ll_add_questions"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_marginTop="20dp"
+                        android:background="@drawable/shp_rounded_white_blue_border"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="15dp"
+                            android:layout_height="15dp"
+                            android:layout_marginEnd="10dp"
+                            android:src="@drawable/ic_add_questions" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:includeFontPadding="false"
+                            android:text="Add Another Question"
+                            android:textColor="@color/blue"
+                            android:textSize="@dimen/fontsize_mini" />
+                    </LinearLayout>
+
+                    <Button
+                        android:id="@+id/frg_edit_profile_btn_update_profile"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginBottom="20dp"
+                        android:background="@drawable/shp_rounded_bg_red"
+                        android:ellipsize="end"
+                        android:includeFontPadding="false"
+                        android:lines="1"
+                        android:paddingBottom="@dimen/button_font_padding"
+                        android:text="Update Profile"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/fontsize_mini"
+                        android:textStyle="bold"
+                        android:visibility="visible" />
+
+
+                </LinearLayout>
+            </ScrollView>
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shp_rounded_top_yellow">
+
+            <RelativeLayout
+                android:id="@+id/fg_edit_profile_rl_panel_interests"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                >
+                <include
+                    layout="@layout/lay_panel_interests"/>
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/fg_edit_profile_rl_panel_questions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <include
+                    layout="@layout/lay_panel_dynamic_questions"/>
+            </RelativeLayout>
+
+
+        </RelativeLayout>
+
+
+    </com.sothree.slidinguppanel.SlidingUpPanelLayout>
+</RelativeLayout>

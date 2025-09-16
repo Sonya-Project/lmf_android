@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:id="@+id/lisitem_quiz_options_ll_parent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="15dp"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:background="@drawable/shp_rect_rounded_yellow">
+
+        <ImageView
+            android:id="@+id/lisitem_quiz_options_imv_dot"
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:layout_marginStart="20dp"
+            android:layout_gravity="center_vertical"
+            android:src="@drawable/ic_white_yellow"/>
+
+        <TextView
+            android:id="@+id/lisitem_quiz_options_txv_option"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="this is option"
+            android:textSize="@dimen/fontsize_mini"
+            android:includeFontPadding="false"
+            android:layout_gravity="center_vertical"
+            android:textColor="@color/white"
+            android:layout_marginStart="20dp"/>
+
+
+
+
+    </LinearLayout>
+
+
+</RelativeLayout>

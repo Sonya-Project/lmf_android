@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/thm_bg">
+
+    <RelativeLayout
+        android:id="@+id/rl_header"
+        android:layout_width="match_parent"
+        android:layout_height="50dp">
+
+        <com.appbroker.roundedimageview.RoundedImageView
+            android:id="@+id/header_imv_user"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="10dp"
+            android:src="@drawable/ic_back_new" />
+
+        <TextView
+            android:id="@+id/header_txv_header_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginStart="5dp"
+            android:ellipsize="end"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:paddingEnd="5dp"
+            android:text="Community"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_small"
+            android:textStyle="bold" />
+
+        <RelativeLayout
+            android:id="@+id/header_rl_right_button"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="10dp"
+            android:visibility="gone">
+
+            <com.urway.careership_android.Utils.RoundedCornerImageView
+                android:id="@+id/frg_connect_imv_switch"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_centerInParent="true"
+                android:src="@drawable/ic_card_view" />
+        </RelativeLayout>
+    </RelativeLayout>
+
+
+    <LinearLayout
+        android:id="@+id/frg_community_ll_search"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_below="@+id/rl_header"
+        android:layout_marginHorizontal="15dp"
+        android:background="@drawable/shp_rounded_white_blue_border">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="5dp"
+            android:src="@drawable/ic_search"
+            app:tint="@color/gray" />
+
+        <EditText
+            android:id="@+id/frg_signup_edt_name"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_weight="0.6"
+            android:background="@color/transparent"
+            android:gravity="start|center_vertical"
+            android:hint="Search Community"
+
+            android:imeOptions="actionDone"
+            android:inputType="text"
+            android:lines="1"
+            android:paddingStart="5dp"
+            android:singleLine="true"
+            android:textAlignment="viewStart"
+            android:textColor="@color/black"
+            android:textColorHint="@color/gray"
+            android:textSize="@dimen/fontsize_mini" />
+
+
+        <ProgressBar
+            android:id="@+id/frg_community_progressbar_small"
+            android:layout_width="0dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center_vertical|end"
+            android:layout_weight="0.1"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <com.urway.careership_android.Utils.ExpandableHeightGridView
+        android:id="@+id/frg_live_rcv_connections"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/frg_community_ll_search"
+        android:layout_marginHorizontal="10dp"
+        android:layout_marginTop="10dp"
+        android:background="@color/transparent"
+        android:divider="@null"
+        android:numColumns="2"
+        android:visibility="visible" />
+
+    <!--card view-->
+    <RelativeLayout
+        android:id="@+id/frg_live_rl_connect_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/rl_header"
+        android:visibility="visible">
+
+
+        <TextView
+            android:id="@+id/frg_live_feeds_txv_no_data"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:paddingHorizontal="30dp"
+            android:text="Oops! Looks like there aren't any people nearby you"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_small"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <com.yuyakaido.android.cardstackview.CardStackView
+                android:id="@+id/cardStackView"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_below="@+id/rl_header"
+                android:layout_marginTop="10dp"
+                android:layout_weight="0.88" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="0.12"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <Button
+                    android:id="@+id/frg_live_feeds_btn_maybe_later"
+                    android:layout_width="0dp"
+                    android:layout_height="45dp"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginEnd="20dp"
+                    android:layout_weight="0.5"
+                    android:background="@drawable/shp_rounded_white_blue_border"
+                    android:ellipsize="end"
+                    android:includeFontPadding="false"
+                    android:lines="1"
+                    android:paddingBottom="@dimen/button_font_padding"
+                    android:text="Maybe Later"
+                    android:textAllCaps="false"
+                    android:textColor="@color/blue"
+                    android:textSize="@dimen/fontsize_small"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/frg_live_feeds_btn_connect"
+                    android:layout_width="0dp"
+                    android:layout_height="45dp"
+                    android:layout_marginEnd="15dp"
+                    android:layout_weight="0.5"
+                    android:background="@drawable/shp_rounded_bg_red"
+                    android:ellipsize="end"
+                    android:includeFontPadding="false"
+                    android:lines="1"
+                    android:paddingBottom="@dimen/button_font_padding"
+                    android:text="Connect"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/fontsize_small"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</RelativeLayout>

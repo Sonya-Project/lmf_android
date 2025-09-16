@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_centerInParent="true"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+
+        <LinearLayout
+            android:id="@+id/dlg_payment_success_ll_parent_cntnr"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shp_rect_rounded_white_medium"
+            android:orientation="vertical"
+            android:paddingStart="26dp"
+            android:paddingTop="15dp"
+
+            android:paddingEnd="26dp"
+            android:paddingBottom="35dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:layout_centerHorizontal="true"
+                    android:text="Currency Converter"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/fontsize_normal" />
+
+<!--                <ImageView-->
+<!--                    android:id="@+id/dlg_moneywallet_imv_cross"-->
+<!--                    android:layout_width="30dp"-->
+<!--                    android:layout_height="30dp"-->
+<!--                    android:layout_alignParentEnd="true"-->
+<!--                    android:layout_marginTop="15dp"-->
+<!--                    android:padding="5dp"-->
+<!--                    android:src="@drawable/icn_cross" />-->
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+                android:background="@color/thm_divider"/>
+
+
+            <LinearLayout
+                android:id="@+id/dlg_moneywallet_ll_details_cntnr"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="15dp">
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="US Dollars"
+                    android:textColor="@color/gray"
+                    android:textSize="@dimen/fontsize_tiny" />
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/edttext_height_medium"
+                    android:background="@drawable/shp_bg_edittext_normal">
+
+                    <EditText
+                        android:id="@+id/dlg_currency_converter_edt_usd"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edttext_height_large"
+                        android:layout_marginStart="2dp"
+                        android:background="@color/transparent"
+                        android:gravity="start|center_vertical"
+                        android:hint="xxx"
+                        android:paddingStart="5dp"
+                        android:imeOptions="actionDone"
+                        android:inputType="number"
+                        android:singleLine="true"
+                        android:textAlignment="viewStart"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/gray"
+                        android:textSize="@dimen/fontsize_mini" />
+                </LinearLayout>
+
+
+                <ImageView
+                    android:id="@+id/dlg_currency_converter_imv_exchanage_fields"
+                    android:layout_width="30dp"
+                    android:layout_height="35dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:layout_gravity="center_horizontal"
+                    android:src="@drawable/ic_currency_exchange"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ghanaian Cedi"
+                    android:textColor="@color/gray"
+                    android:textSize="@dimen/fontsize_tiny" />
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/edttext_height_medium"
+                    android:background="@drawable/shp_bg_edittext_normal">
+
+                    <EditText
+                        android:id="@+id/dlg_currency_converter_edt_ghc"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edttext_height_large"
+                        android:layout_marginStart="2dp"
+                        android:background="@color/transparent"
+                        android:gravity="start|center_vertical"
+                        android:hint="xxx"
+                        android:paddingStart="5dp"
+                        android:imeOptions="actionDone"
+                        android:inputType="number"
+                        android:singleLine="true"
+                        android:textAlignment="viewStart"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/gray"
+                        android:textSize="@dimen/fontsize_mini" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/dlg_currency_converter_btn_convert"
+                    android:layout_width="200dp"
+                    android:layout_height="35dp"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="20dp"
+                    android:background="@drawable/shp_bg_rect_rounded_green_gradient_medium"
+                    android:text="Convert"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/fontsize_small"/>
+
+                <Button
+                    android:id="@+id/dlg_currency_converter_btn_reset"
+                    android:layout_width="200dp"
+                    android:layout_height="35dp"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="20dp"
+                    android:background="@drawable/shp_bg_rect_rounded_greeb_border_white_medium"
+                    android:text="Reset"
+                    android:textColor="@color/thm_green"
+                    android:textSize="@dimen/fontsize_small"/>
+
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,23 @@
+<resources>
+    <dimen name="button_font_padding">0dp</dimen><!--7dp-->
+    <dimen name="edttext_font_padding">0dp</dimen><!--13dp-->
+    <dimen name="textview_font_padding">2dp</dimen><!--3dp-->
+    <dimen name="textview_font_padding_bottombar">0dp</dimen>
+
+
+    <!-- side drawer sizes size -->
+
+
+    <!--<dimen name="button_font_padding">7dp</dimen>-->
+    <!--<dimen name="edttext_font_padding">8dp</dimen>-->
+
+    <dimen name="fontsize_medium">20sp</dimen>
+    <dimen name="fontsize_normal">18sp</dimen>
+    <dimen name="fontsize_small">16sp</dimen>
+    <dimen name="fontsize_mini">14sp</dimen>
+    <dimen name="fontsize_tiny">12sp</dimen>
+    <dimen name="fontsize_tiny2">10sp</dimen>
+    <dimen name="fontsize_micro">8sp</dimen>
+    <dimen name="fontsize_badge">10sp</dimen><!--SPECAIL CASE (using fontsize_tiny) -->
+
+</resources>

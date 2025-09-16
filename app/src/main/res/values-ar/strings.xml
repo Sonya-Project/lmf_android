@@ -1,0 +1,111 @@
+<resources>
+
+    <!--region Application-->
+    <string name="app_name">LMF Network</string>
+    <string name="goole_maps_key">AIzaSyDykNkzGorhQSSUDKkJUzSYFMK04_YeHQ4</string>
+    <!--endregion-->
+
+    <!--region  Screen Titles-->
+    <string name="ttl_prdmenu">قائمة طعام</string><!--review trans-->
+    <string name="ttl_orders">الطلبات</string><!--review trans-->
+    <string name="ttl_offers">عروض</string><!--review trans-->
+    <string name="ttl_more">أكثر</string><!--review trans-->
+    <string name="ttl_cart">الطلبات</string><!--review trans-->
+    <string name="ttl_profile">الملف الشخصي</string><!--review trans-->
+    <string name="ttl_notifications">الإخطارات</string>
+    <string name="ttl_terms">الشروط والأحكام</string>
+    <string name="ttl_about_us">من نحن</string>
+    <string name="frg_more_about_us">من نحن</string>
+    <string name="ttl_privacyplcy">سياسة الخصوصية</string>
+    <!--endregion-->
+
+    <!--region Messages-->
+    <string name="invalid_phone">يرجى إدخال رقم الهاتف الصحيح</string>
+    <string name="invalid_email">يرجى إدخال بريد الإلكتروني الصحيح</string>
+    <string name="invalid_name">يرجى إدخال اسمك</string>
+    <string name="invalid_password">يرجى إدخال كلمة مرور</string>
+    <string name="invalid_new_password">يرجى إدخال كلمة مرور جديدة</string>
+    <string name="invalid_cnf_password">يرجى إدخال تاكيد كلمة المرور الجديدة</string>
+    <string name="invalid_password_short">يجب أن تتكون كلمة المرور من ٦ حروف على الأقل</string>
+    <string name="invalid_newpassword_short">يجب أن تتكون كلمة المرور من ٦ حروف على الأقل</string>
+    <string name="invalid_password_mismatch">كلمة المرور و تأكيد كلمة المرور غير المتطابقين</string>
+    <string name="invalid_newpassword_mismatch">كلمة المرور الجديدة و تأكيد كلمة المرور غير المتطابقين</string>
+    <string name="empty_code">يرجى تأكيد  رقم هاتفك من رمز التحقق الذي تم إرساله إلى هاتفك المحمول</string>
+    <string name="invalid_code">يرجى ادخال الرمز الصحيح</string>
+    <string name="no_value_changed">يرجى تحرير البيانات قبل التحديث</string>
+    <string name="msg_noitems">لا توجد عناصر</string>
+    <!--endregion-->
+
+    <!--region  Dialog Messages-->
+    <string name="dlg_caution">الحذر</string>
+    <string name="dlg_ok">تأكيد</string>
+    <string name="dlg_cancel">إلغاء</string>
+    <string name="dlg_loc_sett_ttl">يرجى تفعيل خدمات موقع هاتفك</string>
+    <string name="dlg_loc_sett_msg">انقر فوق "موافق" للانتقال إلى الإعدادات</string>
+    <!--endregion-->
+
+    <!--region IntroActivity-->
+    <string name="frg_welcome_agree_text">By continuing, you agree to <b>CAPTall\'s Terms and Conditions</b> and <b>Privacy Policy</b> and allow CAPTall to send sms and email to communicate with you</string>
+    <string name="act_intro_switchlang">En</string>
+    <string name="act_intro_bt_eng">English</string>
+    <string name="act_intro_bt_arbc">العربية</string>
+    <string name="act_intro_signin_heading">دخول</string>
+    <string name="act_intro_signup_heading">تسجيل</string>
+    <string name="act_intro_forgotpass_heading">نسيت كلمة المرور ؟</string>
+    <string name="act_intro_verification_heading">رمز التحقق</string>
+    <string name="act_intro_name">أدخل الاسم</string>
+    <string name="act_intro_email">أدخل البريد الإلكترون(اختياري)</string>
+    <string name="act_intro_phonenum">أدخل رقم الهاتف</string>
+    <string name="act_intro_password">أدخل كلمة المرور</string>
+    <string name="act_intro_cnfpassword">تأكيد كلمة المرور</string>
+    <string name="act_intro_verfcode">أدخل رمز التحقق</string>
+    <string name="act_intro_signin">دخول</string>
+    <string name="act_intro_confirm">تأكيد</string>
+    <string name="act_intro_register">تسجيل</string>
+    <string name="act_intro_sendemail">إرسال</string><!--review trans-->
+    <string name="act_intro_forgotpassword">نسيت كلمة المرور؟</string>
+    <string name="act_intro_ddntreceive">لم تتلقى الرمز؟ </string>
+    <string name="act_intro_dnthave">لست عضوا مسجل؟</string>
+    <string name="act_intro_already">العميل الحالي؟ </string>
+    <string name="act_intro_register_here">سجل هنا</string>
+    <string name="act_intro_signin_here">دخول</string><!--review trans-->
+    <string name="act_intro_send_again">إعادة إرسال</string>
+    <string name="act_intro_change_passw_change_password">CHANGE PASSWORD</string>
+    <string name="act_intro_change_passw_enter_passw">Enter Password</string>
+    <string name="act_intro_change_passw_confirm_password">Confirm Password</string>
+    <string name="act_intro_change_passw_confirm">CONFIRM</string>
+    <!--endregion-->
+
+    <!--region BottomTab-->
+    <string name="tab_prdmenu">قائمة طعام</string>
+    <string name="tab_orders">الطلبات</string>
+    <string name="tab_offers">عروض</string>
+    <string name="tab_more">أكثر</string>
+    <!--endregion-->
+
+
+    <!--region MainActivity-->
+    <string name="act_main_cancel">إلغاء</string>
+    <!--endregion-->
+
+    <!--region MoreFragment-->
+    <string name="more_language">(English)</string>
+    <string name="more_swtchlang">تغيير اللغة</string>
+    <string name="more_profile">الملف الشخصي</string><!--review trans-->
+    <string name="more_notifications">إشعارات</string>
+    <string name="more_terms">الشروط والأحكام</string>
+    <string name="more_privacyplcy">سياسة الخصوصية</string>
+    <string name="more_logout">تسجيل خروج</string>
+    <!--endregion-->
+
+    <!--region ProfileFragment-->
+    <string name="profile_name">أسم العميل</string><!--review trans-->
+    <string name="profile_email">البريد الإلكتروني</string><!--review trans-->
+    <string name="profile_phonenum">رقم الهاتف</string><!--review trans-->
+    <string name="profile_password">كلمة المرور</string>
+    <string name="profile_newpassword">كلمة المرور الجديدة</string>
+    <string name="profile_cnfpassword">تأكيد كلمة المرور</string>
+    <string name="profile_update">تحديث</string><!--review trans-->
+    <!--endregion-->
+
+</resources>

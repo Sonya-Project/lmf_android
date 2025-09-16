@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/transparent"
+    android:orientation="vertical"
+    android:paddingBottom="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="30dp"
+        android:background="@drawable/shp_rect_rounded_white_medium"
+        android:minWidth="400dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/dialog_custom_alert_camera_txv_heading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="10dp"
+            android:paddingStart="0dp"
+            android:text="@string/custm_alert_camera_add_photo"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_medium"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/thm_divider" />
+
+        <TextView
+            android:id="@+id/dialog_custom_alert_camera_txv_camera"
+            android:layout_width="match_parent"
+            android:layout_height="25dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="10dp"
+            android:gravity="center_vertical"
+            android:text="@string/custm_alert_camera_take_photo"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_normal" />
+
+        <TextView
+            android:id="@+id/dialog_custom_alert_camera_txv_gallery"
+            android:layout_width="match_parent"
+            android:layout_height="25dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="10dp"
+            android:text="@string/custm_alert_camera_select_gallery"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_normal" />
+
+        <TextView
+            android:id="@+id/dialog_custom_alert_camera_txv_cancell"
+            android:layout_width="match_parent"
+            android:layout_height="25dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="20dp"
+            android:text="@string/custm_alert_camera_cancel"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_normal" />
+
+
+    </LinearLayout>
+
+
+</LinearLayout>

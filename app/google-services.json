@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "526391891778",
+    "project_id": "careership-56e70",
+    "storage_bucket": "careership-56e70.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:526391891778:android:4985e6cffc5ad69ea01adb",
+        "android_client_info": {
+          "package_name": "com.lmfnetwork"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "526391891778-idlbagto33rf3mda66mg1a8pfaka3m8o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuuF4bXstwyBs3qBMSxfr7rDckbj6inEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "526391891778-idlbagto33rf3mda66mg1a8pfaka3m8o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "526391891778-vib1fj4l3r3sbrtlqungi85hhab2iq29.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.lmfnetwork.careerr"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

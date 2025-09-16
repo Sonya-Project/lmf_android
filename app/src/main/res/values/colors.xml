@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="colorPrimary">@color/thm_red</color><!--#ff2d55-->
+    <color name="colorPrimaryDark">@color/thm_grey</color>
+    <color name="colorAccent">@color/thm_red</color>
+
+
+    <color name="textColorPrimaryDark">#37474f</color>
+    <color name="textColorPrimaryLight">#F5F5F5</color>
+
+    <!-- General Colors -->
+    <color name="white">#ffffff</color>
+    <color name="black">#ff000000</color>
+    <color name="brown">#ff4e3d29</color>
+    <color name="green">#16ca6b</color>
+    <color name="gray">#7c7c7c</color>
+    <color name="blue">#174DA5</color>
+    <color name="blue_light">#32C5FF</color>
+    <color name="blue_light2">#174DA542</color>
+    <color name="navy">#135999</color>
+    <color name="pink">#fdedf4</color>
+    <color name="carribean">#13619c</color>
+    <color name="maroon">#3f0000</color>
+    <color name="red">#D81639</color>
+    <color name="red_dim">#EEE3D7</color>
+    <color name="red_light">#FF878E</color>
+    <color name="red2">#D81639</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- App Colors -->
+    <color name="thm_bg">#FFF9F2</color>
+    <color name="thm_red">#D81639</color>
+    <color name="thm_blue">#174DA5</color>
+    <color name="thm_grey">#E6E7E8</color>
+    <color name="thm_gray_light">#EFEFEF</color>
+<!--    <color name="thm_bg">#FCFCFC</color>-->
+    <color name="thm_green">#336601</color>
+    <color name="thm_green_light">#68824F</color>
+    <color name="thm_yellow">#FEA91B</color>
+    <color name="thm_yellow2">#FFC400</color>
+    <color name="thm_error">#ca2306</color>
+    <color name="thm_card_light">#fafafa</color>
+    <color name="thm_divider">#ebebeb</color>
+    <color name="thm_text_hint">#465861</color>
+    <color name="thm_light_green">#8ACE72</color>
+    <color name="thm_bottomtabbar">#ff2d55</color>
+    <color name="thm_text_placehodler">#d7d7d7</color>
+    <color name="thm_bg_loader">#3c000000</color>
+    <color name="thm_shadow">#57525200</color>
+
+</resources>
+

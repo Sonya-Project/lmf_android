@@ -1,0 +1,137 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:local="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/thm_bg">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:weightSum="3">
+
+            <TextView
+                android:id="@+id/frg_onrto_viewpgr_txv_skiptour"
+                android:layout_width="wrap_content"
+                android:layout_height="0dp"
+                android:layout_gravity="end"
+                android:layout_marginEnd="20dp"
+                android:layout_weight="0.2"
+
+                android:gravity="center_vertical"
+                android:text="Skip"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_mini"
+                android:visibility="gone" />
+
+            <androidx.viewpager.widget.ViewPager
+                android:id="@+id/frg_intro_viewpager"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="2.6" />
+
+            <!--        <com.viewpagerindicator.CirclePageIndicator-->
+            <!--            android:id="@+id/frg_intro_viewpagr_indicator"-->
+            <!--            android:layout_width="fill_parent"-->
+            <!--            android:layout_height="wrap_content"-->
+            <!--            android:layout_alignParentBottom="true"-->
+            <!--            android:layout_marginBottom="10dp"-->
+            <!--            android:background="@color/transparent"-->
+            <!--            android:padding="10dip"-->
+            <!--            app:fillColor="@color/white"-->
+            <!--            app:radius="3dp"-->
+            <!--            app:strokeWidth="0dp" />-->
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="0.4"
+                android:paddingStart="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+
+                    <RelativeLayout
+                        android:id="@+id/frg_intro_viewpager_rl_back"
+                        android:layout_width="0dp"
+                        android:layout_weight="0.25"
+                        android:visibility="invisible"
+                        android:layout_height="wrap_content">
+                        <ImageView
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:src="@drawable/ic_back_circle"/>
+                    </RelativeLayout>
+
+                    <LinearLayout
+                        android:layout_height="wrap_content"
+                        android:layout_width="0dp"
+                        android:orientation="vertical"
+                        android:gravity="center_horizontal"
+                        android:layout_weight="0.33">
+
+                        <TextView
+                            android:id="@+id/frg_intro_viewapger_txv_steps"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Step 1/3"
+                            android:textStyle="normal"
+                            android:textColor="@color/red"/>
+
+                        <com.tbuonomo.viewpagerdotsindicator.DotsIndicator
+                            android:id="@+id/dots_indicator"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            app:dotsColor="@color/red_dim"
+                            app:dotsCornerRadius="4dp"
+                            android:layout_marginTop="5dp"
+                            app:dotsSize="8dp"
+                            app:dotsSpacing="4dp"
+                            app:dotsWidthFactor="2.5"
+                            app:progressMode="true"
+                            app:selectedDotColor="@color/thm_red" />
+
+                    </LinearLayout>
+
+
+                    <Button
+                        android:id="@+id/frg_interests_btn_next"
+
+                        android:layout_height="40dp"
+                        android:layout_width="0dp"
+                        android:layout_weight="0.41"
+                        android:layout_alignParentEnd="true"
+                        android:layout_marginStart="15dp"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginBottom="20dp"
+                        android:background="@drawable/shp_rounded_bg_red"
+                        android:ellipsize="end"
+                        android:includeFontPadding="false"
+                        android:lines="1"
+                        android:paddingBottom="@dimen/button_font_padding"
+                        android:text="Next"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/fontsize_mini"
+                        android:textStyle="bold"
+                        android:visibility="visible" />
+
+
+                </LinearLayout>
+
+
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

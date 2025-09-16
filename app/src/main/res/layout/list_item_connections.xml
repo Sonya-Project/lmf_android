@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/transparent">
+
+    <LinearLayout
+        android:id="@+id/listitem_connect_ll_parent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        android:paddingBottom="10dp"
+        android:background="@drawable/shp_rounded_white_blue_border_mini"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <com.urway.careership_android.Utils.CircleImageView
+            android:id="@+id/listitem_connect_imv_image"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/shp_circle_gray_gradient"
+            android:layout_marginTop="15dp"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:id="@+id/listitem_connect_txv_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="--"
+                android:paddingEnd="5dp"
+                android:layout_marginTop="15dp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_mini"
+                android:includeFontPadding="false"
+                android:layout_marginStart="5dp"
+                />
+
+            <TextView
+                android:id="@+id/listitem_connect_txv_role"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="--"
+                android:layout_marginTop="7dp"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_tiny"
+                android:layout_marginBottom="20dp"
+                android:includeFontPadding="false"
+                android:layout_marginStart="5dp"/>
+
+            <LinearLayout
+                android:id="@+id/listitem_connect_ll_chat"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:paddingHorizontal="30dp"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/shp_bg_rounded_border_red"
+                android:gravity="center">
+
+                <ImageView
+                    android:layout_width="15dp"
+                    android:layout_height="15dp"
+                    android:src="@drawable/ic_chat_red"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="Chat"
+                    android:textSize="@dimen/fontsize_mini"
+                    android:textColor="@color/red"
+                    android:includeFontPadding="false"/>
+
+            </LinearLayout>
+
+
+
+
+
+        </LinearLayout>
+
+
+
+
+    </LinearLayout>
+
+</RelativeLayout>

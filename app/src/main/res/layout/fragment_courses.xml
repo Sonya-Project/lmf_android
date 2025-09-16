@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/thm_bg">
+
+    <RelativeLayout
+        android:id="@+id/rl_header"
+        android:layout_width="match_parent"
+        android:layout_height="50dp">
+
+        <RelativeLayout
+            android:id="@+id/header_rl_back"
+            android:layout_width="40dp"
+            android:layout_height="50dp">
+
+
+
+            <ImageView
+                android:id="@+id/header_imv_back"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_centerInParent="true"
+                android:background="@drawable/ic_back_new" />
+
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/header_txv_header_user_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="55dp"
+            android:ellipsize="end"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:paddingEnd="5dp"
+            android:text="Masterclasses"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_normal"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_below="@+id/rl_header"
+        android:paddingHorizontal="15dp"
+        android:paddingTop="15dp">
+
+        <TextView
+            android:id="@+id/listitem_connect_txv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginStart="5dp"
+            android:layout_marginTop="15dp"
+            android:ellipsize="end"
+            android:visibility="gone"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:paddingEnd="5dp"
+            android:text="Courses"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_normal"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/edttext_height_large"
+            android:layout_marginTop="20dp"
+            android:visibility="gone"
+            android:background="@drawable/shp_rect_rounded_black_border_medium"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/frg_connect_edt_search"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/edttext_height_large"
+                android:layout_marginStart="2dp"
+                android:layout_marginEnd="70dp"
+                android:background="@color/transparent"
+                android:gravity="start|center_vertical"
+                android:hint="Search"
+                android:imeOptions="actionNext"
+                android:inputType="text"
+                android:lines="1"
+                android:paddingStart="15dp"
+                android:singleLine="true"
+                android:textAlignment="viewStart"
+                android:textColor="@color/black"
+                android:textColorHint="@color/gray"
+                android:textSize="@dimen/fontsize_mini" />
+
+            <ImageView
+                android:id="@+id/frg_connect_imv_filte"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_gravity="center_vertical"
+                android:layout_marginStart="-50dp"
+                android:src="@drawable/ic_filter" />
+        </LinearLayout>
+
+
+        <com.urway.careership_android.Utils.ExpandableHeightGridView
+            android:id="@+id/frg_home_grv_categories"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="20dp"
+            android:gravity="center_horizontal"
+            android:layout_gravity="center_horizontal"
+            android:background="@color/transparent"
+            android:clipToPadding="true"
+            android:horizontalSpacing="10dp"
+            android:numColumns="2"
+            android:verticalSpacing="20dp" />
+
+
+    </LinearLayout>
+
+</RelativeLayout>

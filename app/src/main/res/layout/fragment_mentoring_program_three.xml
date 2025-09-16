@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/thm_bg">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="20dp"
+        android:paddingHorizontal="15dp">
+
+
+        <TextView
+            android:id="@+id/listitem_connect_txv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mentoring Programme"
+            android:layout_gravity="center_horizontal"
+            android:paddingEnd="5dp"
+            android:layout_marginTop="15dp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_normal"
+            android:includeFontPadding="false"
+            android:layout_marginStart="5dp"
+            />
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Which field you would like to have more expertise *"
+            android:layout_gravity="start"
+            android:paddingEnd="5dp"
+            android:layout_marginTop="25dp"
+            android:textStyle="bold"
+            android:ellipsize="end"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_mini"
+            android:includeFontPadding="false"
+            android:layout_marginStart="5dp"
+            />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/shp_rect_rounded_white_medium">
+            <Spinner
+                android:id="@+id/frg_mentorship_spr_experties"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:paddingStart="10dp"
+
+                android:layout_centerVertical="true"
+                android:popupBackground="@color/thm_bg"
+                android:dropDownWidth="match_parent"
+                android:overlapAnchor="false"
+                android:spinnerMode="dropdown" />
+        </RelativeLayout>
+
+        <RadioGroup
+            android:id="@+id/frg_mentoring_three_rdb_grp_experties"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:layout_marginTop="10dp">
+
+            <RadioButton
+                android:id="@+id/marketing"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Marketing"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/technology"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Technology"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/digital"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Digital"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/enterp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Entrepreneurship/Business"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+
+            <RadioButton
+                android:id="@+id/creative"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Creative"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/media"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Media/Arts"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/politics"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Politics"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/banking"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Banking/Finance"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/law"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Law"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/education"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Education"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/social"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Social charity/Enterprise"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/acedemics"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Academia"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/wellness"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Wellness/Health"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/coaching"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Coaching"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/consultency"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Consultancy"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/fashion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Fashion/Lifestyle/Beauty"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/data"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Data"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/accounting"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Accounting"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/othersss"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Other"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="What is the one thing you would like support with? *"
+            android:layout_gravity="start"
+            android:paddingEnd="5dp"
+            android:layout_marginTop="40dp"
+            android:textStyle="bold"
+            android:ellipsize="end"
+            android:textColor="@color/black"
+            android:textSize="@dimen/fontsize_mini"
+            android:includeFontPadding="false"
+            android:layout_marginStart="5dp"
+            />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/shp_rect_rounded_white_medium">
+            <Spinner
+                android:id="@+id/frg_mentorship_spr_support"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:paddingStart="10dp"
+
+                android:layout_centerVertical="true"
+                android:popupBackground="@color/thm_bg"
+                android:dropDownWidth="match_parent"
+                android:overlapAnchor="false"
+                android:spinnerMode="dropdown" />
+        </RelativeLayout>
+
+        <RadioGroup
+            android:id="@+id/frg_mentoring_three_rdb_grp_support"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:layout_marginTop="10dp">
+
+            <RadioButton
+                android:id="@+id/publicc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Public Speaking"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/overall"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Overall Confidence"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/entering"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Entering the Workplace"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/interviewing"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Interview Skills and CV Best Practice"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+
+            <RadioButton
+                android:id="@+id/navigating"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Navigating the Workplace"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/applying"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Applying for your Next Role"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/changing"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Changing Industry"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/industory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Industry Knowledge"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+
+            <RadioButton
+                android:id="@+id/starting"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Starting a Business"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+            <RadioButton
+                android:id="@+id/otherssss"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Other"
+                android:paddingLeft="10dip"
+                style="@style/radionbutton"
+                android:textSize="@dimen/fontsize_mini"
+                android:checked="false" />
+        </RadioGroup>
+
+       
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="40dp"
+            android:layout_alignParentBottom="true"
+            android:paddingHorizontal="0dp">
+
+            <Button
+                android:id="@+id/frg_mentoring_three_btn_previos"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/edttext_height_large"
+                android:background="@drawable/shp_rounded_bg_red_dim"
+                android:ellipsize="end"
+                android:layout_weight="0.5"
+                android:includeFontPadding="false"
+                android:lines="1"
+                android:paddingBottom="@dimen/button_font_padding"
+                android:text="Previous"
+                android:textAllCaps="false"
+                android:textColor="@color/black"
+                android:textSize="@dimen/fontsize_mini"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="60dp"
+                android:layout_height="match_parent"/>
+
+            <Button
+                android:id="@+id/frg_mentoring_three_btn_next"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/edttext_height_large"
+                android:background="@drawable/shp_rounded_bg_red"
+                android:ellipsize="end"
+                android:layout_weight="0.5"
+                android:includeFontPadding="false"
+                android:lines="1"
+                android:paddingBottom="@dimen/button_font_padding"
+                android:text="Next"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="@dimen/fontsize_mini"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </LinearLayout>
+    </ScrollView>
+</RelativeLayout>
